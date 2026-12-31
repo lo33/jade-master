@@ -1087,7 +1087,7 @@
           <img id="introHeroImg" alt="開石大師：寶石大亨" class="w-full h-full object-cover" />
           <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#131924] via-[#131924]/25 to-black/40"></div>
           <div class="absolute top-3 left-3 right-3 flex items-center justify-between z-10">
-            <span id="introChapter" class="text-[11px] font-mono font-black tracking-wider px-2.5 py-1 rounded-full bg-black/65 border border-amber-400/50 text-amber-300 backdrop-blur-sm">開石大師</span>
+            <span id="introChapter" class="font-mono font-black tracking-wider px-3 py-1 rounded-full backdrop-blur-sm" style="font-size:12px;background:rgba(9,13,20,0.85);border:1.5px solid #fbbf24;color:#fde68a;">開石大師</span>
             <button type="button" id="btnIntroSkip" class="text-xs font-bold text-slate-200 bg-black/55 hover:bg-black/80 rounded-full px-2.5 py-1 border border-white/15 cursor-pointer">略過 →</button>
           </div>
           <div id="introCoverBadge" class="hidden"></div>
@@ -1097,11 +1097,11 @@
           <div class="flex flex-col items-center text-center space-y-2">
             <div id="introIcon" class="hidden w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-500/20 to-amber-500/20 border border-emerald-400/40 items-center justify-center text-2xl shadow-lg">⛏️</div>
             <h2 id="introTitle" class="text-2xl font-black tracking-wide bg-gradient-to-r from-amber-200 via-yellow-300 to-emerald-300 bg-clip-text text-transparent">-</h2>
-            <p id="introBody" class="text-xs sm:text-sm text-slate-300 leading-relaxed whitespace-pre-line"></p>
-            <div id="introPills" class="flex flex-wrap items-center justify-center gap-1.5 pt-1 text-[11px] font-bold">
-              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-emerald-300">🪨 稀有原石</span>
-              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-amber-300">🏺 傳世玉雕</span>
-              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-sky-300">⚡ 5 天爭霸</span>
+            <div id="introBody" style="font-size:15px;line-height:1.75;color:#f1f5f9;width:100%;"></div>
+            <div id="introPills" class="flex flex-wrap items-center justify-center gap-2 pt-1">
+              <span class="px-3 py-1 rounded-lg" style="background:#064e3b;border:1.5px solid #34d399;color:#ecfdf5;font-size:12px;font-weight:800;">🪨 稀有原石</span>
+              <span class="px-3 py-1 rounded-lg" style="background:#451a03;border:1.5px solid #fbbf24;color:#fef3c7;font-size:12px;font-weight:800;">🏺 傳世玉雕</span>
+              <span class="px-3 py-1 rounded-lg" style="background:#0c4a6e;border:1.5px solid #38bdf8;color:#e0f2fe;font-size:12px;font-weight:800;">⚡ 5 天爭霸</span>
             </div>
           </div>
 
@@ -2062,11 +2062,11 @@
     ];
 
     const MARKET_STORIES = {
-      stall:       { day: 1, icon: '🏕️', bgMusic: '瑞麗早市攤', chapter: 'Day 1 · 瑞麗早市攤', title: '四位對手，各帶 $10,000 起步！', body: 'Jack, Lily, David, and you start even.\nCrack open your first geodes and hunt for gems!' },
-      border:      { day: 2, icon: '⛰️', bgMusic: 'Nevada Frontier Guitar', chapter: 'Day 2 · 緬甸抹谷礦區', title: 'Fresh Quarry Haul', body: 'Bigger geodes, higher stakes.\nDaily stall fees are rising—aim for big hits!' },
-      auction:     { day: 3, icon: '🏮', bgMusic: 'Tucson Gem Lounge Jazz', chapter: 'Day 3 · 騰衝老坑坊', title: 'The Gem Show Heats Up', body: 'Tougher crusts, trickier cuts.\nRivals are bidding aggressively now.' },
-      blackmarket: { day: 4, icon: '🚢', bgMusic: 'Long Beach Heist Pulse', chapter: 'Day 4 · Long Beach Container Night', title: 'High-Stakes Containers', body: 'One container geode can make your fortune—or bust you.' },
-      imperial:    { day: 5, icon: '🏙️', bgMusic: 'Manhattan Finale Brass', chapter: 'Day 5 · Manhattan Finale', title: 'Final Night! Who Rules the Vault?', body: 'No stall fee tonight. Final settlement at 18:00!' }
+      stall:       { day: 1, icon: '🏕️', bgMusic: '瑞麗早市攤', chapter: '第 1 天 · 瑞麗早市攤', title: '四位選手，公平起步！', body: '帶著 $10,000 勇闖毛料早市！\n挑選、沖洗、敲窗、一刀切出第一桶金吧！' },
+      border:      { day: 2, icon: '⛰️', bgMusic: '抹谷礦區', chapter: '第 2 天 · 緬甸抹谷礦區', title: '礦區新料到貨', body: '原石更大、水頭更足，風險與報酬同步上升！\n今晚攤位費提高，瞄準稀有高價原石出擊！' },
+      auction:     { day: 3, icon: '🏮', bgMusic: '騰衝老坑坊', chapter: '第 3 天 · 騰衝老坑坊', title: '老坑原石全面升溫', body: '皮殼更厚、判斷更考驗眼力。\n從今天起有機會開出傳說級 LR 原石，對手也開始搶價了！' },
+      blackmarket: { day: 4, icon: '🚢', bgMusic: '仰光公盤港口', chapter: '第 4 天 · 仰光公盤港口', title: '高價公盤開標之夜', body: '一顆重量級公盤原石，就可能翻轉整個排行榜！\n善用 X 光透視與適時借貸，把握逆轉機會。' },
+      imperial:    { day: 5, icon: '🏙️', bgMusic: '香港珠寶拍賣會', chapter: '第 5 天 · 香港珠寶拍賣會', title: '決戰最終夜！誰是寶石之王？', body: '今晚免收攤位費！\n18:00 準時封盤，結算 4 人總資產正式排名！' }
     };
 
     // 每晚場地與盤房維持費 (Day 5 天免收, 直接封盤結算!)
@@ -7223,16 +7223,23 @@
 
     function showMarketStoryModal(mktId) {
       const st = MARKET_STORIES[mktId] || MARKET_STORIES.stall;
-      let bodyText = st.body;
+      let bodyHtml = '';
       if (mktId === 'stall' && Array.isArray(game.rivals) && game.rivals.length >= 3) {
         const names = game.rivals.map(r => r.name);
-        bodyText = `${names[0]}, ${names[1]}, ${names[2]}, and you start even.\nCrack open your first geodes and hunt for gems!`;
+        bodyHtml = `<div style="font-size:15px;line-height:1.8;color:#f1f5f9;text-align:left;" class="space-y-2.5">
+          <div class="p-2.5 rounded-lg" style="background:rgba(251,191,36,0.12);border:1px solid rgba(251,191,36,0.4);color:#fef3c7;font-weight:800;">
+            👥 本局對手：${names[0]}、${names[1]}、${names[2]} 與你
+          </div>
+          <p style="font-weight:600;color:#e2e8f0;margin:0;">四位選手皆從 <strong style="color:#34d399;font-weight:900;">$10,000</strong> 公平起跑！<br/>挑選第一批原石，切開挖出稀世寶石奪得先機吧！</p>
+        </div>`;
+      } else {
+        bodyHtml = `<div style="font-size:15px;line-height:1.85;color:#f1f5f9;font-weight:600;text-align:left;white-space:pre-line;">${st.body}</div>`;
       }
       showModal(
         st.chapter,
         `${st.icon} ${st.title}`,
-        `<div class="p-3.5 rounded-xl bg-[var(--background,#0d1117)] border border-emerald-500/35 text-xs text-slate-200 leading-relaxed whitespace-pre-line">${bodyText}</div>`,
-        [{ label: '🛒 逛逛市集 →', cls: 'w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer' }]
+        `<div class="p-4 rounded-xl bg-[var(--background,#0d1117)] border border-emerald-500/45">${bodyHtml}</div>`,
+        [{ label: '🛒 逛逛市集 →', cls: 'w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-base cursor-pointer' }]
       );
     }
 
@@ -7343,7 +7350,7 @@
                 </div>
                 <span class="font-mono text-base font-black text-emerald-300 shrink-0">${fmt(entry.wealth)}</span>
               </div>
-              <div class="text-[11px] text-emerald-200/80 font-mono mt-0.5">現金 ${fmt(game.cash)} · 負債 ${fmt((game.debt || 0) + getTotalRivalOwedByPlayer())}</div>
+              <div class="text-xs font-mono font-bold mt-0.5" style="color:#f8fafc;">現金 ${fmt(game.cash)} · 負債 ${fmt((game.debt || 0) + getTotalRivalOwedByPlayer())}</div>
             </div>
           </div>`;
         }
@@ -9469,7 +9476,28 @@
       ic.textContent = sl.icon;
       document.getElementById('introChapter').textContent = sl.chapter;
       document.getElementById('introTitle').textContent = sl.title;
-      document.getElementById('introBody').textContent = sl.body;
+      const bodyEl = document.getElementById('introBody');
+      if (sl.isCover) {
+        bodyEl.innerHTML = `<p style="font-size:15px;line-height:1.8;font-weight:600;color:#f1f5f9;text-align:center;white-space:pre-line;margin:0;">${sl.body}</p>`;
+      } else {
+        bodyEl.innerHTML = `<div style="text-align:left;font-size:14px;line-height:1.65;color:#f1f5f9;" class="space-y-2">
+          <div style="display:flex;gap:8px;align-items:flex-start;padding:9px 11px;border-radius:12px;background:#0f172a;border:1px solid rgba(52,211,153,0.35);">
+            <span style="flex-shrink:0;font-weight:900;color:#34d399;">① 選石</span>
+            <span style="font-weight:600;color:#e2e8f0;">360° 旋轉觀察皮殼，挑選原石帶上工作台。</span>
+          </div>
+          <div style="display:flex;gap:8px;align-items:flex-start;padding:9px 11px;border-radius:12px;background:#0f172a;border:1px solid rgba(56,189,248,0.35);">
+            <span style="flex-shrink:0;font-weight:900;color:#38bdf8;">② 鑑定</span>
+            <span style="font-weight:600;color:#e2e8f0;">高壓水刀沖洗與敲石開窗（敲太多次會裂開！）。</span>
+          </div>
+          <div style="display:flex;gap:8px;align-items:flex-start;padding:9px 11px;border-radius:12px;background:#0f172a;border:1px solid rgba(251,191,36,0.35);">
+            <span style="flex-shrink:0;font-weight:900;color:#fbbf24;">③ 決策</span>
+            <span style="font-weight:600;color:#e2e8f0;">趁高價提早賣給買家，或切開再雕成傳世玉器！</span>
+          </div>
+          <div style="padding:9px 12px;border-radius:12px;background:rgba(251,191,36,0.14);border:1.5px solid rgba(251,191,36,0.5);text-align:center;font-weight:800;font-size:13.5px;color:#fef3c7;">
+            你與 3 位對手皆從 <span style="color:#34d399;font-weight:900;">$10,000</span> 起步 · 5 天後總資產最高奪冠！
+          </div>
+        </div>`;
+      }
       document.getElementById('btnIntroNext').textContent = sl.cta;
       document.getElementById('introDots').innerHTML = INTRO_SLIDES.map((_, i) =>
         `<span class="h-1.5 rounded-full transition-all ${i === introStep ? 'w-6' : 'w-1.5'}" style="background:${i === introStep ? '#fbbf24' : 'rgba(148,163,184,0.55)'}"></span>`
