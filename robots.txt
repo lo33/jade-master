@@ -1,0 +1,4 @@
+# Cloudflare test build: disallow crawlers by default.
+# Change to "Allow: /" when ready for public SEO indexing.
+User-agent: *
+Disallow: /
