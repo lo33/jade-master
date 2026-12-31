@@ -4448,7 +4448,7 @@
       bench.pointerActive = false; bench.touchMode = 'action'; bench.aimP1 = null; bench.aimP2 = null;
       bench.cutProgress = stone.cut ? 1 : 0;
       bench.draggingSaw = false;
-      bench.autoSawing = false; bench.auto沖洗 = false; bench.washSfxTimer = 0; bench.aimStep = 'draw'; bench.cleanSparkleTimer = 0; bench.cleanSparkles = [];
+      bench.autoSawing = false; bench.autoWashing = false; bench.washSfxTimer = 0; bench.aimStep = 'draw'; bench.cleanSparkleTimer = 0; bench.cleanSparkles = [];
       bench.splitProg = stone.cut ? 1 : 0;
       bench.splitThudPlayed = stone.cut;
       bench.rinseProg = stone.cut ? 1 : 0;
@@ -4801,7 +4801,7 @@
       game.gradeCounts[minDef.grade] = (game.gradeCounts[minDef.grade] || 0) + 1;
       if (typeof getDailySeedInfo === 'function') {
         const _dk = getDailySeedInfo().key;
-        if (!game.dailyBest) game.daily最高 = {};
+        if (!game.dailyBest) game.dailyBest = {};
         if (st.finalValue > (game.dailyBest[_dk] || 0)) game.dailyBest[_dk] = st.finalValue;
       }
       if (st.finalValue > game.bestVal) {
@@ -4889,7 +4889,7 @@
       const lineW = 240 * baseScale, x0 = bw / 2 - lineW / 2;
 
       // Step 1: Cinematic High-Pressure Water-Jet Gun 3D Wash Animation!
-      if (bench.auto沖洗 && bench.phase === 'wash') {
+      if (bench.autoWashing && bench.phase === 'wash') {
         st.rotY = (st.rotY || 0) + dt * 2.7;
         st.rotX = (st.rotX || 0) + dt * 1.35;
         st.washProg = Math.min(1, (st.washProg || 0) + dt * (st.isFreeTrial ? 0.78 : 0.64));
@@ -4914,7 +4914,7 @@
         document.getElementById('benchStonePill').textContent = `💧 沖洗 ${pct}%`;
         if (pct < 100) document.getElementById('btnStagePrimary').textContent = `💧 高壓沖洗中 (${pct}%)…`;
         if (st.washProg >= 1) {
-          bench.auto沖洗 = false;
+          bench.autoWashing = false;
           const wOut = st.washOutcome || 'clean';
           if (wOut === 'clean') {
             bench.fxFlash = 0.14;
@@ -5021,7 +5021,7 @@
       bench.critFxTimer = Math.max(0, bench.critFxTimer - dt);
       if (bench.cleanSparkleTimer > 0) bench.cleanSparkleTimer = Math.max(0, bench.cleanSparkleTimer - dt);
       if (bench.swipeFlash > 0) { bench.swipeFlash = Math.max(0, bench.swipeFlash - dt * 3.5); if (bench.swipeFlash === 0 && !bench.pointerActive) bench.swipeTrail = []; }
-      if (st && !st.cut && !bench.pointerActive && !bench.auto沖洗 && bench.phase !== 'sawing') {
+      if (st && !st.cut && !bench.pointerActive && !bench.autoWashing && bench.phase !== 'sawing') {
         if (Math.abs(st.velY || 0) > 0.0004 || Math.abs(st.velX || 0) > 0.0004) {
           st.rotY = (st.rotY || 0) + (st.velY || 0);
           st.rotX = (st.rotX || 0) + (st.velX || 0);
@@ -5538,7 +5538,7 @@
       const x = e.clientX - rect.left, y = e.clientY - rect.top;
       bench.mouseX = x; bench.mouseY = y; bench.isHover = true;
       const st = bench.stone;
-      if (!st || st.cut || bench.auto沖洗 || bench.phase === 'sawing') return;
+      if (!st || st.cut || bench.autoWashing || bench.phase === 'sawing') return;
       bench.pointerActive = true;
       if (benchCanvas.classList.contains('hand-touch')) benchCanvas.classList.add('hand-touching');
       bench.dragStartX = x; bench.dragStartY = y;
@@ -5564,7 +5564,7 @@
       const x = e.clientX - rect.left, y = e.clientY - rect.top;
       bench.mouseX = x; bench.mouseY = y; bench.isHover = true;
       const st = bench.stone;
-      if (!bench.pointerActive || !st || st.cut || bench.auto沖洗 || bench.phase === 'sawing') return;
+      if (!bench.pointerActive || !st || st.cut || bench.autoWashing || bench.phase === 'sawing') return;
       const dx = x - bench.lastDragX, dy = y - bench.lastDragY;
       bench.lastDragX = x; bench.lastDragY = y;
 
@@ -6026,7 +6026,7 @@
         // In Step 1: before wash, quick tap starts wash; AFTER wash, quick tap chips that exact 3D spot!
         if (st && bench.phase === 'wash' && (bench.dragMoved || 0) < 10) {
           if ((st.washProg || 0) < 0.98) {
-            bench.auto沖洗 = true;
+            bench.autoWashing = true;
             bench.washSfxTimer = 0;
             sfx.waterRinse();
             updateBenchUI();
@@ -6075,7 +6075,7 @@
       const gradeOv = document.getElementById('benchGradeOverlay');
 
       const isChipReady = !!(st && !st.cut && bench.phase === 'wash' && (st.washProg || 0) >= 0.98 && !bench.autoWashing);
-      const canHandTouch = !!(st && !bench.auto沖洗 && bench.phase !== 'sawing' && bench.phase !== 'splitting' && !isChipReady);
+      const canHandTouch = !!(st && !bench.autoWashing && bench.phase !== 'sawing' && bench.phase !== 'splitting' && !isChipReady);
       benchCanvas.classList.toggle('hand-touch', canHandTouch);
       benchCanvas.classList.toggle('chip-mode', isChipReady);
       if (!canHandTouch) benchCanvas.classList.remove('hand-touching');
@@ -8936,7 +8936,7 @@
       });
     }
 
-    function showCraftSelectModal(just雕刻次數Batch = false, focusChunkIdx = null) {
+    function showCraftSelectModal(justCarvedBatch = false, focusChunkIdx = null) {
       const st = bench.stone;
       if (!st || !st.cut || st.finalValue <= 0 || st.polishCrack) return;
       if (!st.yieldChunks || !st.yieldChunks.length) generateYieldChunks(st);
@@ -8958,7 +8958,7 @@
         heroChunk = highChunks[0];
       }
 
-      if (just雕刻次數Batch && heroChunk) {
+      if (justCarvedBatch && heroChunk) {
         const g = heroChunk.crafted.grade;
         if (g === 'LR' || g === 'UR') {
           sfx.megaCrit(g === 'LR');
@@ -9168,7 +9168,7 @@
       }
       if (bench.phase === 'wash' && !bench.autoWashing) {
         if ((st.washProg || 0) < 0.98) {
-          bench.auto沖洗 = true;
+          bench.autoWashing = true;
           bench.washSfxTimer = 0;
           sfx.waterRinse();
           updateBenchUI();
@@ -9498,7 +9498,7 @@
       bench.stone = st;
       bench.phase = 'wash';
       bench.rinseProg = 0;
-      bench.auto沖洗 = false;
+      bench.autoWashing = false;
       game.freeTrialDone = true;
       saveGame();
       switchView('bench');
@@ -10315,7 +10315,7 @@
       _dsBtn.addEventListener('click', () => {
         sfx.init(); sfx.click();
         const info = getDailySeedInfo();
-        const best = (game.daily最高 && game.dailyBest[info.key]) || 0;
+        const best = (game.dailyBest && game.dailyBest[info.key]) || 0;
         showModal(
           `📅 每日種子 · ${info.key}`,
           info.mod.name,
