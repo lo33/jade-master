@@ -859,7 +859,7 @@
 
           <!-- Minimal Top Pill + Revealed Grade Badge -->
           <div class="pointer-events-none absolute top-2.5 left-3 right-3 flex items-center justify-between gap-2">
-            <div id="benchStonePill" class="px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur border border-white/10 text-xs text-slate-200 font-medium truncate max-w-[75%]">
+            <div id="benchStonePill" class="px-2.5 py-1 rounded-lg bg-black/75 backdrop-blur border border-white/20 truncate max-w-[75%]" style="font-size:13px;font-weight:800;color:#f8fafc;">
               Bench Ready
             </div>
             <div id="benchGradeOverlay" class="hidden px-3 py-1 rounded-lg font-mono text-sm font-black tracking-wider backdrop-blur fade-up">
@@ -880,7 +880,7 @@
 
         <!-- Docked Action Bar BELOW the 3D Geode (never overlaps the rock!) -->
         <div id="benchActionOverlay" class="hidden shrink-0 w-full px-2.5 py-1.5 bg-[#0b1017] border-t border-white/10 flex flex-col items-center gap-1">
-          <span id="aimAngleLbl" class="hidden font-mono text-[11px] font-bold text-amber-300 bg-black/75 px-3 py-0.5 rounded-full border border-white/15">切割角度 0°</span>
+          <span id="aimAngleLbl" class="hidden font-mono font-bold bg-black/80 px-3 py-0.5 rounded-full border border-amber-400/50" style="font-size:13px;font-weight:800;color:#fde047;">切割角度 0°</span>
           <div class="flex flex-wrap items-center justify-center gap-1.5">
             <button id="btnBackMarket" class="hidden px-3 py-1.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 active:scale-95 text-slate-200 font-black text-xs border border-white/20 cursor-pointer transition whitespace-nowrap">
               ← 返回市集
@@ -889,16 +889,16 @@
               🔍 X 光透視
             </button>
             <button id="btnLaserAd" class="hidden px-3 py-1.5 rounded-xl bg-fuchsia-500/25 hover:bg-fuchsia-500/40 active:scale-95 text-fuchsia-200 font-black text-xs border border-fuchsia-400/60 cursor-pointer transition whitespace-nowrap">
-              ✨ ⚡ Laser Cleave
+              ⚡ 雷射精切
             </button>
             <button id="btnStagePrimary" class="px-4 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-black text-xs sm:text-sm shadow border border-amber-200/60 cursor-pointer transition whitespace-nowrap">
-              💧 下一級：Wash →
+              💧 下一步：沖洗 →
             </button>
             <button id="btnAutoCut" class="hidden px-4 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-black text-xs sm:text-sm shadow border border-amber-200/60 cursor-pointer transition whitespace-nowrap">
-              🪚 Cut Now!
+              🪚 立即切開！
             </button>
           </div>
-          <div id="benchTouchHint" class="text-[10px] sm:text-xs font-bold text-amber-200/90 px-2 py-0.5 text-center leading-tight">🖱️ 拖曳／👆 滑動 360° 觀察</div>
+          <div id="benchTouchHint" class="text-center leading-snug" style="font-size:13.5px;font-weight:800;color:#fef08a;background:rgba(245,158,11,0.14);border:1px solid rgba(251,191,36,0.45);border-radius:10px;padding:5px 12px;max-width:100%;">🖱️ 拖曳／👆 滑動 360° 觀察</div>
         </div>
       </div>
 
@@ -906,7 +906,7 @@
       <aside class="flex-1 min-h-0 w-full lg:flex-none lg:w-[340px] bg-[var(--card,#151b24)] border-t lg:border-t-0 lg:border-l border-[var(--border,#263042)] flex flex-col overflow-hidden">
         <!-- Pinned Non-Scrolling Top Header: 3-Step Bar + Stone Name & Original Purchase Price -->
         <div id="benchPinnedHeader" class="shrink-0 px-3 sm:px-4 pt-2.5 pb-2 border-b border-[var(--border,#263042)] bg-[var(--card,#151b24)] space-y-2 z-10">
-          <div id="stageStepper" class="grid grid-cols-3 gap-1.5 text-center font-mono text-[10px] font-black">
+          <div id="stageStepper" class="grid grid-cols-3 gap-1.5 text-center font-mono font-black" style="font-size:12px;">
             <div data-st="wash"    class="py-1 rounded-lg bg-amber-500 text-black">① 沖洗</div>
             <div data-st="cut"     class="py-1 rounded-lg bg-slate-800 text-slate-400">② 切石/敲擊</div>
             <div data-st="craft"   class="py-1 rounded-lg bg-slate-800 text-slate-400">③ 雕刻</div>
@@ -932,7 +932,7 @@
           <div id="crowdBox" class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-emerald-500/35 space-y-1.5">
             <div class="hidden sm:flex items-center justify-between text-[11px]">
               <span class="font-black text-emerald-300">👥 現場鑑定師與出價</span>
-              <span id="windowStatusLbl" class="font-mono text-[10px] text-amber-300">即時競標中</span>
+              <span id="windowStatusLbl" class="font-mono" style="font-size:12px;font-weight:800;color:#fde047;">即時競標中</span>
             </div>
             <div id="crowdOfferBox" class="hidden p-2 rounded-lg bg-amber-500/10 border border-amber-400/40 space-y-1">
               <div class="flex items-center justify-between text-xs font-mono gap-2">
@@ -973,7 +973,7 @@
               <span id="resCrackLossLabel">💔 Crack Penalty</span>
               <span id="resCrackLossAmt" class="font-mono text-rose-400 shrink-0">-$0</span>
             </div>
-            <div id="resPolishNote" class="hidden text-[11px] font-bold pt-1 border-t border-[var(--border,#263042)]"></div>
+            <div id="resPolishNote" class="hidden pt-1.5 border-t border-[var(--border,#263042)]" style="font-size:13px;line-height:1.45;font-weight:800;"></div>
           </div>
 
           <div id="resAngleNote" class="hidden text-[10px] font-bold px-2 py-0.5 rounded-lg bg-sky-500/15 border border-sky-400/35 text-sky-200"></div>
@@ -992,7 +992,7 @@
             <div id="craftFlavorLbl" class="text-[10px] text-amber-200"></div>
           </div>
 
-          <div id="resCrowdLine" class="hidden sm:block p-2 rounded-lg bg-[#0d1117] border border-white/10 text-[11px] text-slate-200 leading-snug"></div>
+          <div id="resCrowdLine" class="hidden sm:block p-2.5 rounded-lg bg-[#0d1117] border border-white/15 leading-snug" style="font-size:13px;font-weight:700;color:#f8fafc;"></div>
 
           <!-- Follow-up Cut Button (2nd cut -> Final cut) -->
           <button id="btnPolishGamble" class="hidden w-full py-2 rounded-xl bg-gradient-to-r from-amber-500/25 to-orange-500/25 hover:from-amber-500/40 hover:to-orange-500/40 border border-amber-400/70 text-amber-200 font-black text-xs cursor-pointer transition shadow">
