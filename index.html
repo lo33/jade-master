@@ -764,7 +764,7 @@
     <!-- Row 1: Day & Energy (Left) + Prominent Live Rival Rank (Top-Right) -->
     <div class="hdr-top-row">
       <div class="flex items-center gap-1.5 min-w-0">
-        <div class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-emerald-500/15 border border-emerald-500/35 flex items-center justify-center font-black text-emerald-400 text-[9px] sm:text-[10px] shrink-0">CG1.0</div>
+        <div class="w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-emerald-500/15 border border-emerald-500/35 flex items-center justify-center font-black text-emerald-400 text-[9px] sm:text-[10px] shrink-0">V1.0</div>
         <span id="hdrDay" class="text-[11px] sm:text-xs font-mono font-black px-1.5 sm:px-2 py-0.5 rounded-md bg-amber-500/15 text-amber-400 border border-amber-500/30 whitespace-nowrap">D1/5</span>
         <span id="hdrEnergy" class="text-[11px] sm:text-xs font-mono font-bold px-1.5 sm:px-2 py-0.5 rounded-md bg-sky-500/15 text-sky-400 border border-sky-500/30 whitespace-nowrap" title="Market hours: 08:00–18:00">🕗 08:00</span>
         <span id="hdrGoal" class="hidden xl:inline text-[11px] text-[var(--muted-foreground,#94a3b8)] font-mono truncate"></span>
@@ -773,9 +773,9 @@
       <button id="btnHdrRank" class="rank-1" title="Tap to view full 4-player standings, loans & rival events">
         <span class="hr-main">
           <span id="hdrRankMain">👑 #1/4</span>
-          <span id="hdrRankGap" class="hr-gap">EVEN</span>
+          <span id="hdrRankGap" class="hr-gap">平手</span>
         </span>
-        <span id="hdrRankSub" class="hr-sub">Standings · Tap ▾</span>
+        <span id="hdrRankSub" class="hr-sub">戰況 · 點擊 ▾</span>
       </button>
     </div>
 
@@ -821,13 +821,13 @@
       <div class="shrink-0 px-2.5 sm:px-4 py-1 border-b border-[var(--border,#263042)]/60 bg-[var(--background,#0d1117)]/60 flex flex-wrap items-center justify-between gap-x-1.5 gap-y-0.5 text-[10px] font-mono">
         <div class="flex items-center gap-1.5 min-w-0 shrink-0">
           <button id="btnMarketStory" class="px-1.5 py-0.5 rounded bg-emerald-500/15 hover:bg-emerald-500/30 border border-emerald-400/40 text-emerald-300 font-bold text-[10px] cursor-pointer whitespace-nowrap">📖 劇情</button>
-          <span id="mktInfoLbl" class="hidden sm:inline text-[var(--muted-foreground,#94a3b8)] whitespace-nowrap">Stock: 20 Geodes</span>
-          <span id="mktPnlPill" class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-800/80 border border-white/10 text-slate-300 whitespace-nowrap">P&L $0</span>
+          <span id="mktInfoLbl" class="hidden sm:inline text-[var(--muted-foreground,#94a3b8)] whitespace-nowrap">原石：20 顆</span>
+          <span id="mktPnlPill" class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-800/80 border border-white/10 text-slate-300 whitespace-nowrap">今日 $0</span>
           <span id="mktStreakPill" class="hidden px-1.5 py-0.5 rounded text-[10px] font-black whitespace-nowrap"></span>
         </div>
         <div class="flex items-center gap-1.5 shrink-0">
-          <button id="btnLoanShark" class="px-1.5 py-0.5 rounded-md bg-rose-500/20 hover:bg-rose-500/35 border border-rose-400/50 text-rose-300 font-black text-[10px] cursor-pointer whitespace-nowrap" title="Bank Advance / Loans">🏦 Loan</button>
-          <span id="mktFeeLbl" class="text-red-400 font-bold whitespace-nowrap">Fee $1,000</span>
+          <button id="btnLoanShark" class="px-1.5 py-0.5 rounded-md bg-rose-500/20 hover:bg-rose-500/35 border border-rose-400/50 text-rose-300 font-black text-[10px] cursor-pointer whitespace-nowrap" title="Bank Advance / Loans">🏦 預借</button>
+          <span id="mktFeeLbl" class="text-red-400 font-bold whitespace-nowrap">攤位費 $1,000</span>
         </div>
       </div>
       <div id="mktBailoutBar" class="hidden shrink-0 px-3 py-1.5 bg-gradient-to-r from-amber-500/20 to-emerald-500/20 border-b border-amber-400/50 flex items-center justify-between gap-2">
@@ -880,7 +880,7 @@
 
         <!-- Docked Action Bar BELOW the 3D Geode (never overlaps the rock!) -->
         <div id="benchActionOverlay" class="hidden shrink-0 w-full px-2.5 py-1.5 bg-[#0b1017] border-t border-white/10 flex flex-col items-center gap-1">
-          <span id="aimAngleLbl" class="hidden font-mono text-[11px] font-bold text-amber-300 bg-black/75 px-3 py-0.5 rounded-full border border-white/15">Cut Angle 0°</span>
+          <span id="aimAngleLbl" class="hidden font-mono text-[11px] font-bold text-amber-300 bg-black/75 px-3 py-0.5 rounded-full border border-white/15">切割角度 0°</span>
           <div class="flex flex-wrap items-center justify-center gap-1.5">
             <button id="btnBackMarket" class="hidden px-3 py-1.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 active:scale-95 text-slate-200 font-black text-xs border border-white/20 cursor-pointer transition whitespace-nowrap">
               ← 返回市集
@@ -892,13 +892,13 @@
               ✨ ⚡ Laser Cleave
             </button>
             <button id="btnStagePrimary" class="px-4 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-black text-xs sm:text-sm shadow border border-amber-200/60 cursor-pointer transition whitespace-nowrap">
-              💧 Next: Wash →
+              💧 下一級：Wash →
             </button>
             <button id="btnAutoCut" class="hidden px-4 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 active:scale-95 text-black font-black text-xs sm:text-sm shadow border border-amber-200/60 cursor-pointer transition whitespace-nowrap">
               🪚 Cut Now!
             </button>
           </div>
-          <div id="benchTouchHint" class="text-[10px] sm:text-xs font-bold text-amber-200/90 px-2 py-0.5 text-center leading-tight">🖱️ Drag / 👆 Swipe 360°</div>
+          <div id="benchTouchHint" class="text-[10px] sm:text-xs font-bold text-amber-200/90 px-2 py-0.5 text-center leading-tight">🖱️ 拖曳／👆 滑動 360° 觀察</div>
         </div>
       </div>
 
@@ -932,11 +932,11 @@
           <div id="crowdBox" class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-emerald-500/35 space-y-1.5">
             <div class="hidden sm:flex items-center justify-between text-[11px]">
               <span class="font-black text-emerald-300">👥 現場鑑定師與出價</span>
-              <span id="windowStatusLbl" class="font-mono text-[10px] text-amber-300">Live Bidding</span>
+              <span id="windowStatusLbl" class="font-mono text-[10px] text-amber-300">即時競標中</span>
             </div>
             <div id="crowdOfferBox" class="hidden p-2 rounded-lg bg-amber-500/10 border border-amber-400/40 space-y-1">
               <div class="flex items-center justify-between text-xs font-mono gap-2">
-                <span id="crowdTopBidderLbl" class="text-amber-200/90 truncate">Top Offer</span>
+                <span id="crowdTopBidderLbl" class="text-amber-200/90 truncate">最高出價</span>
                 <strong id="crowdOfferPrice" class="text-amber-300 text-sm shrink-0">$0</strong>
               </div>
               <div id="crowdCostRow" class="flex items-center justify-between text-[11px] font-mono text-slate-300 border-t border-white/10 pt-1">
@@ -1015,7 +1015,7 @@
     <!-- VIEW 3: GALLERY & 21-MINERAL CODEX -->
     <section id="viewGallery" class="hidden flex-1 min-h-0 flex flex-col overflow-hidden">
       <div class="shrink-0 px-4 py-2.5 border-b border-[var(--border,#263042)] bg-[var(--card,#151b24)]/50 flex items-center justify-between gap-2 text-xs">
-        <span class="font-black text-sm">Codex &amp; Research</span>
+        <span class="font-black text-sm">圖鑑與研究</span>
         <div class="flex items-center gap-1.5">
           <span id="galCodexStat" class="font-mono px-2 py-1 rounded-md bg-[var(--background,#0d1117)] border border-[var(--border,#263042)] font-bold">🪨 0/30</span>
           <span id="galCraftStat" class="font-mono px-2 py-1 rounded-md bg-[var(--background,#0d1117)] border border-amber-500/40 text-amber-300 font-bold">🏺 0/30</span>
@@ -1023,9 +1023,9 @@
       </div>
 
       <div class="shrink-0 flex gap-1.5 px-3 pt-2" id="galTabs">
-        <button data-gt="stone" class="gal-tab flex-1 py-2 px-1 rounded-xl text-[11px] font-black border cursor-pointer whitespace-nowrap">🪨 Geodes</button>
-        <button data-gt="craft" class="gal-tab flex-1 py-2 px-1 rounded-xl text-[11px] font-black border cursor-pointer whitespace-nowrap">🏺 Crafts</button>
-        <button data-gt="badges" class="gal-tab flex-1 py-2 px-1 rounded-xl text-[11px] font-black border cursor-pointer whitespace-nowrap">📋 Research</button>
+        <button data-gt="stone" class="gal-tab flex-1 py-2 px-1 rounded-xl text-[11px] font-black border cursor-pointer whitespace-nowrap">🪨 原石</button>
+        <button data-gt="craft" class="gal-tab flex-1 py-2 px-1 rounded-xl text-[11px] font-black border cursor-pointer whitespace-nowrap">🏺 雕刻</button>
+        <button data-gt="badges" class="gal-tab flex-1 py-2 px-1 rounded-xl text-[11px] font-black border cursor-pointer whitespace-nowrap">📋 研究</button>
       </div>
       <div class="flex-1 overflow-y-auto scroll-ios p-3 sm:p-4 space-y-5">
         <div class="hidden space-y-4" id="secMuseum">
@@ -1072,7 +1072,7 @@
     <div id="modalOverlay" class="hidden absolute inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center p-2.5 sm:p-4 z-40">
       <div class="bg-[var(--card,#151b24)] border border-[var(--border,#263042)] rounded-2xl max-w-md w-full overflow-y-auto p-3 sm:p-4 shadow-2xl space-y-2 sm:space-y-3 fade-up" style="max-height:calc(100% - 8px)">
         <div class="space-y-0.5">
-          <div id="modalTag" class="text-[11px] font-mono font-bold text-amber-400 uppercase tracking-wider">REPORT</div>
+          <div id="modalTag" class="text-[11px] font-mono font-bold text-amber-400 uppercase tracking-wider">戰報</div>
           <h2 id="modalTitle" class="text-lg sm:text-2xl font-black tracking-tight leading-tight">-</h2>
         </div>
         <div id="modalBody" class="text-sm text-[var(--muted-foreground,#94a3b8)] space-y-3 leading-relaxed"></div>
@@ -1084,10 +1084,10 @@
     <div id="introOverlay" class="hidden fixed inset-0 z-50 bg-[#06090f]/95 backdrop-blur-md flex items-center justify-center p-3 sm:p-4">
       <div class="relative w-full max-w-md rounded-3xl overflow-hidden border border-amber-400/40 bg-gradient-to-b from-[#131924] via-[#0c1119] to-[#080b10] shadow-[0_0_60px_rgba(245,158,11,0.22)] fade-up">
         <div id="introHeroWrap" class="relative h-44 sm:h-48 w-full overflow-hidden bg-[#0b1017]">
-          <img id="introHeroImg" alt="Gem Rush Cover" class="w-full h-full object-cover" />
+          <img id="introHeroImg" alt="開石大師：寶石大亨" class="w-full h-full object-cover" />
           <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#131924] via-[#131924]/25 to-black/40"></div>
           <div class="absolute top-3 left-3 right-3 flex items-center justify-between z-10">
-            <span id="introChapter" class="text-[11px] font-mono font-black tracking-wider px-2.5 py-1 rounded-full bg-black/65 border border-amber-400/50 text-amber-300 backdrop-blur-sm">WEST GEM RUSH</span>
+            <span id="introChapter" class="text-[11px] font-mono font-black tracking-wider px-2.5 py-1 rounded-full bg-black/65 border border-amber-400/50 text-amber-300 backdrop-blur-sm">開石大師</span>
             <button type="button" id="btnIntroSkip" class="text-xs font-bold text-slate-200 bg-black/55 hover:bg-black/80 rounded-full px-2.5 py-1 border border-white/15 cursor-pointer">略過 →</button>
           </div>
           <div id="introCoverBadge" class="hidden"></div>
@@ -1801,7 +1801,7 @@
     const FAIL_TAUNTS = [
       '😂 Greedy cut! Sliced your fortune straight into the trash!',
       '💀 CRACK! Shattered completely—the crowd is laughing!',
-      '🤡 Why push your luck?! Should have taken the cash—now $0!',
+      '🤡 何必硬拚呢！早知道拿錢了——現在歸 $0！',
       '🔥 One cut to heaven, one cut to $0!'
     ];
 
@@ -2062,7 +2062,7 @@
     ];
 
     const MARKET_STORIES = {
-      stall:       { day: 1, icon: '🏕️', bgMusic: '瑞麗早市攤', chapter: 'Day 1 · 瑞麗早市攤', title: 'Four Rivals, $10,000 Each!', body: 'Jack, Lily, David, and you start even.\nCrack open your first geodes and hunt for gems!' },
+      stall:       { day: 1, icon: '🏕️', bgMusic: '瑞麗早市攤', chapter: 'Day 1 · 瑞麗早市攤', title: '四位對手，各帶 $10,000 起步！', body: 'Jack, Lily, David, and you start even.\nCrack open your first geodes and hunt for gems!' },
       border:      { day: 2, icon: '⛰️', bgMusic: 'Nevada Frontier Guitar', chapter: 'Day 2 · 緬甸抹谷礦區', title: 'Fresh Quarry Haul', body: 'Bigger geodes, higher stakes.\nDaily stall fees are rising—aim for big hits!' },
       auction:     { day: 3, icon: '🏮', bgMusic: 'Tucson Gem Lounge Jazz', chapter: 'Day 3 · 騰衝老坑坊', title: 'The Gem Show Heats Up', body: 'Tougher crusts, trickier cuts.\nRivals are bidding aggressively now.' },
       blackmarket: { day: 4, icon: '🚢', bgMusic: 'Long Beach Heist Pulse', chapter: 'Day 4 · Long Beach Container Night', title: 'High-Stakes Containers', body: 'One container geode can make your fortune—or bust you.' },
@@ -2303,14 +2303,14 @@
       const cutTotal = (game.discovered && game.discovered[mineralId]) || 0;
       const tasks = isScrap
         ? [
-            Object.assign({ label: 'Number cracked open' },  _taskEval(cutTotal,     [1, 3, 6, 10, 15, 20], 1)),
-            Object.assign({ label: 'Cut with zero cracks' }, _taskEval(r.clean || 0, [1, 3, 6, 10],         1))
+            Object.assign({ label: '累計切開次數' },  _taskEval(cutTotal,     [1, 3, 6, 10, 15, 20], 1)),
+            Object.assign({ label: '無裂紋切開次數' }, _taskEval(r.clean || 0, [1, 3, 6, 10],         1))
           ]
         : [
-            Object.assign({ label: 'Number cracked open' },  _taskEval(cutTotal,      [1, 3, 6, 12], 1)),
-            Object.assign({ label: 'Cut with zero cracks' }, _taskEval(r.clean || 0,  [2, 5],        1)),
-            Object.assign({ label: '2nd Cut wins' },         _taskEval(r.cut2 || 0,   [1, 3],        1)),
-            Object.assign({ label: 'Carved into a craft' },  _taskEval(r.carved || 0, [1, 3],        1))
+            Object.assign({ label: '累計切開次數' },  _taskEval(cutTotal,      [1, 3, 6, 12], 1)),
+            Object.assign({ label: '無裂紋切開次數' }, _taskEval(r.clean || 0,  [2, 5],        1)),
+            Object.assign({ label: '第二刀成功次數' },         _taskEval(r.cut2 || 0,   [1, 3],        1)),
+            Object.assign({ label: '雕成精品次數' },  _taskEval(r.carved || 0, [1, 3],        1))
           ];
       const level = tasks.reduce((s, t) => s + t.done, 0);
       const complete = level >= 10;
@@ -2327,14 +2327,14 @@
       const isLR = famTotal <= 2;
       const tasks = isLR
         ? [
-            Object.assign({ label: 'Times carved' },            _taskEval(carvedTotal, [1, 2, 4, 6],    1)),
-            Object.assign({ label: 'Unique colors collected' }, _taskEval(colCnt,      [1, 2],          1)),
-            Object.assign({ label: 'Artisan+ finish' },         _taskEval(r.fine || 0, [1, 2, 3, 5],    1))
+            Object.assign({ label: '累計雕刻次數' },            _taskEval(carvedTotal, [1, 2, 4, 6],    1)),
+            Object.assign({ label: '已收集色系數' }, _taskEval(colCnt,      [1, 2],          1)),
+            Object.assign({ label: '匠心以上成品數' },         _taskEval(r.fine || 0, [1, 2, 3, 5],    1))
           ]
         : [
-            Object.assign({ label: 'Times carved' },            _taskEval(carvedTotal, [1, 3, 6, 10],    1)),
-            Object.assign({ label: 'Unique colors collected' }, _taskEval(colCnt,      [1, 3, famTotal], 1)),
-            Object.assign({ label: 'Artisan+ finish' },         _taskEval(r.fine || 0, [1, 2, 4],        1))
+            Object.assign({ label: '累計雕刻次數' },            _taskEval(carvedTotal, [1, 3, 6, 10],    1)),
+            Object.assign({ label: '已收集色系數' }, _taskEval(colCnt,      [1, 3, famTotal], 1)),
+            Object.assign({ label: '匠心以上成品數' },         _taskEval(r.fine || 0, [1, 2, 4],        1))
           ];
       const level = tasks.reduce((s, t) => s + t.done, 0);
       const complete = level >= 10;
@@ -2539,37 +2539,37 @@
     function rollCraftGrade(stoneGrade = 'R') {
       const r = Math.random() * 100;
       if (r < 8) {
-        return { grade: 'R', label: 'Shattered', mult: 0.30, failed: true, note: '💥 Cracked on the lathe! Only small fragments survived.' };
+        return { grade: 'R', label: '已碎裂', mult: 0.30, failed: true, note: '💥 Cracked on the lathe! Only small fragments survived.' };
       }
       if (r < 26) {
-        return { grade: 'R', label: 'Flawed', mult: 0.72, failed: true, note: '⚠️ Hidden fracture forced a smaller cut—value reduced.' };
+        return { grade: 'R', label: '有瑕疵', mult: 0.72, failed: true, note: '⚠️ Hidden fracture forced a smaller cut—value reduced.' };
       }
       const s = (r - 26) / 74 * 100;
       if (stoneGrade === 'LR') {
-        if (s < 25) return { label: 'Legendary Finish',  mult: 2.65, failed: false, note: '👑 Museum-grade perfection! Collectors are going wild!' };
-        if (s < 70) return { label: 'Masterwork Finish', mult: 1.75, failed: false, note: '🌟 Stunning masterwork polish! Auction houses are bidding!' };
-        return             { label: 'Artisan Finish',    mult: 1.32, failed: false, note: '✨ Crisp artisan polish—solid value boost!' };
+        if (s < 25) return { label: '傳奇極品',  mult: 2.65, failed: false, note: '👑 Museum-grade perfection! Collectors are going wild!' };
+        if (s < 70) return { label: '大師傑作', mult: 1.75, failed: false, note: '🌟 Stunning masterwork polish! Auction houses are bidding!' };
+        return             { label: '匠心精雕',    mult: 1.32, failed: false, note: '✨ Crisp artisan polish—solid value boost!' };
       }
       if (stoneGrade === 'UR') {
-        if (s < 10) return { label: 'Legendary Finish',  mult: 2.40, failed: false, note: '👑 Extraordinary carving quality! Massive collector bonus!' };
-        if (s < 60) return { label: 'Masterwork Finish', mult: 1.65, failed: false, note: '🌟 Brilliant luster unleashed—huge value jump!' };
-        return             { label: 'Artisan Finish',    mult: 1.30, failed: false, note: '✨ Refined cut—worth more than the raw block!' };
+        if (s < 10) return { label: '傳奇極品',  mult: 2.40, failed: false, note: '👑 Extraordinary carving quality! Massive collector bonus!' };
+        if (s < 60) return { label: '大師傑作', mult: 1.65, failed: false, note: '🌟 Brilliant luster unleashed—huge value jump!' };
+        return             { label: '匠心精雕',    mult: 1.30, failed: false, note: '✨ Refined cut—worth more than the raw block!' };
       }
       if (stoneGrade === 'SSR') {
-        if (s < 2)  return { label: 'Legendary Finish',  mult: 2.25, failed: false, note: '👑 Flawless heirloom finish—huge value multiplier!' };
-        if (s < 18) return { label: 'Masterwork Finish', mult: 1.68, failed: false, note: '🌟 Masterwork precision—buyers are thrilled!' };
-        if (s < 65) return { label: 'Artisan Finish',    mult: 1.35, failed: false, note: '✨ Clean artisan finish—buyers love it!' };
-        return             { label: 'Fine Cut',          mult: 1.08, failed: false, note: '👍 Solid craftsmanship—steady profit.' };
+        if (s < 2)  return { label: '傳奇極品',  mult: 2.25, failed: false, note: '👑 Flawless heirloom finish—huge value multiplier!' };
+        if (s < 18) return { label: '大師傑作', mult: 1.68, failed: false, note: '🌟 Masterwork precision—buyers are thrilled!' };
+        if (s < 65) return { label: '匠心精雕',    mult: 1.35, failed: false, note: '✨ Clean artisan finish—buyers love it!' };
+        return             { label: '精良切工',          mult: 1.08, failed: false, note: '👍 Solid craftsmanship—steady profit.' };
       }
       if (stoneGrade === 'SR') {
-        if (s < 4)  return { label: 'Masterwork Finish', mult: 1.75, failed: false, note: '🌟 Superb carving skill boosted this piece\'s value!' };
-        if (s < 20) return { label: 'Artisan Finish',    mult: 1.38, failed: false, note: '✨ Crisp artisan finish—big value bump!' };
-        if (s < 66) return { label: 'Fine Cut',          mult: 1.12, failed: false, note: '👍 Neat finish—modest profit!' };
-        return             { label: 'Standard Finish',   mult: 0.90, failed: false, note: '😅 Heavy trim loss—slightly below raw value.' };
+        if (s < 4)  return { label: '大師傑作', mult: 1.75, failed: false, note: '🌟 Superb carving skill boosted this piece\'s value!' };
+        if (s < 20) return { label: '匠心精雕',    mult: 1.38, failed: false, note: '✨ Crisp artisan finish—big value bump!' };
+        if (s < 66) return { label: '精良切工',          mult: 1.12, failed: false, note: '👍 Neat finish—modest profit!' };
+        return             { label: '標準成品',   mult: 0.90, failed: false, note: '😅 Heavy trim loss—slightly below raw value.' };
       }
-      if (s < 3)  return { label: 'Artisan Finish',      mult: 1.40, failed: false, note: '✨ Crisp carving brought out the stone\'s best shine!' };
-      if (s < 18) return { label: 'Fine Cut',            mult: 1.18, failed: false, note: '👍 Clever cut saved the best spots for a profit!' };
-      return             { label: 'Standard Finish',     mult: 1.00, failed: false, note: '🪨 Basic polish—broke even on the raw block.' };
+      if (s < 3)  return { label: '匠心精雕',      mult: 1.40, failed: false, note: '✨ Crisp carving brought out the stone\'s best shine!' };
+      if (s < 18) return { label: '精良切工',            mult: 1.18, failed: false, note: '👍 Clever cut saved the best spots for a profit!' };
+      return             { label: '標準成品',     mult: 1.00, failed: false, note: '🪨 Basic polish—broke even on the raw block.' };
     }
     const HYPE_TAGS = [
       { text: '🔥 今日新貨', cls: 'bg-orange-500/85 text-black' },
@@ -2742,31 +2742,31 @@
           // R-tier bust / loss (45% — mirrors player R rate)
           const loss = Math.round(stake * (0.55 + Math.random() * 0.42));
           r.wealth = Math.max(50000, Math.round(r.wealth - loss));
-          r.lastEvent = `Busted -${fmt(loss)} on a dud geode. Worth ${fmt(r.wealth)}.`;
+          r.lastEvent = `切中廢料賠了 -${fmt(loss)}。總資產 ${fmt(r.wealth)}。`;
           headlines.push(`${r.emoji} ${r.name} busted -${fmt(loss)} (${fmt(r.wealth)})`);
         } else if (roll < 0.79) {
           // SR-tier modest gain/break-even (34% — mirrors player SR rate)
           const gain = Math.round(stake * (0.15 + Math.random() * 0.55));
           r.wealth = Math.round(r.wealth + gain);
-          r.lastEvent = `Cut SR gem (+${fmt(gain)}). Worth ${fmt(r.wealth)}.`;
+          r.lastEvent = `切出 SR 寶石 (+${fmt(gain)})。總資產 ${fmt(r.wealth)}。`;
           headlines.push(`${r.emoji} ${r.name} cut SR (+${fmt(gain)})`);
         } else if (roll < 0.94) {
           // SSR-tier strong win (15% — mirrors player SSR rate)
           const gain = Math.round(stake * (1.2 + Math.random() * 1.4));
           r.wealth = Math.round(r.wealth + gain);
-          r.lastEvent = `Hit SSR gem (+${fmt(gain)})! Worth ${fmt(r.wealth)}.`;
+          r.lastEvent = `爆出 SSR 寶石 (+${fmt(gain)})！總資產 ${fmt(r.wealth)}。`;
           headlines.push(`${r.emoji} ${r.name} hit SSR (+${fmt(gain)})!`);
         } else if (roll < 0.99) {
           // UR-tier huge hit (5% — mirrors player UR rate)
           const gain = Math.round(stake * (3.2 + Math.random() * 2.5));
           r.wealth = Math.round(r.wealth + gain);
-          r.lastEvent = `Pulled UR gem (+${fmt(gain)})! Worth ${fmt(r.wealth)}!`;
+          r.lastEvent = `開出 UR 稀世寶石 (+${fmt(gain)})！總資產 ${fmt(r.wealth)}！`;
           headlines.push(`🔥 ${r.emoji} ${r.name} pulled UR (+${fmt(gain)})!`);
         } else {
           // LR-tier legendary jackpot (1% — mirrors player LR rate)
           const gain = Math.round(stake * (7.5 + Math.random() * 5.0));
           r.wealth = Math.round(r.wealth + gain);
-          r.lastEvent = `LEGENDARY LR!! Worth ${fmt(r.wealth)}!`;
+          r.lastEvent = `開出傳說 LR！！總資產 ${fmt(r.wealth)}！`;
           headlines.push(`👑 ${r.emoji} ${r.name} hit LR LEGENDARY (${fmt(r.wealth)})!`);
         }
       }
@@ -2836,7 +2836,7 @@
         freeTrialDone: false,
         codexNew: { s: {}, c: {} },
         craftGradeCounts: { R: 0, SR: 0, SSR: 0, UR: 0, LR: 0 },
-        rivalFeed: '📢 All 4 rivals start with $10,000! Jack, Lily & David are hunting in the 瑞麗早市攤…'
+        rivalFeed: '📢 4 位對手皆從 $10,000 起步，正在熱烈搜石中：瑞麗早市攤…'
       };
     }
 
@@ -4577,7 +4577,7 @@
 
       showBenchFxBanner(
         `<div class="px-5 py-3.5 rounded-2xl bg-gradient-to-br from-red-950/95 via-rose-900/95 to-slate-950/95 border-2 border-red-400 shadow-[0_0_35px_rgba(239,68,68,0.8)]">
-           <div class="text-xl sm:text-2xl font-black text-red-300 tracking-wider">🤡 BUST! $0</div>
+           <div class="text-xl sm:text-2xl font-black text-red-300 tracking-wider">🤡 切垮了！$0</div>
            <div class="text-xs font-bold text-red-100 mt-1.5 leading-snug">${tauntMsg}</div>
          </div>`,
         'taunt-wobble',
@@ -4727,14 +4727,14 @@
         });
       }
       document.getElementById('benchActionOverlay').classList.add('hidden');
-      document.getElementById('benchStonePill').textContent = 'Splitting Geode…';
+      document.getElementById('benchStonePill').textContent = '原石裂開中…';
     }
 
     function startWaterRinse() {
       if (bench.phase !== 'dusty') return;
       bench.phase = 'rinsing';
       bench.rinseProg = 0;
-      document.getElementById('benchStonePill').textContent = '💧 Rinsing cut face…';
+      document.getElementById('benchStonePill').textContent = '💧 沖洗切面中…';
       sfx.waterRinse();
     }
 
@@ -4801,7 +4801,7 @@
       game.gradeCounts[minDef.grade] = (game.gradeCounts[minDef.grade] || 0) + 1;
       if (typeof getDailySeedInfo === 'function') {
         const _dk = getDailySeedInfo().key;
-        if (!game.dailyBest) game.dailyBest = {};
+        if (!game.dailyBest) game.daily最高 = {};
         if (st.finalValue > (game.dailyBest[_dk] || 0)) game.dailyBest[_dk] = st.finalValue;
       }
       if (st.finalValue > game.bestVal) {
@@ -5625,7 +5625,7 @@
 
           const deg = Math.round(((st.cutAngle * 180 / Math.PI) % 180 + 180) % 180);
           const lbl = document.getElementById('aimAngleLbl');
-          if (lbl) lbl.textContent = `Slicing ${Math.round(bench.cutProgress * 100)}% · ${deg}°`;
+          if (lbl) lbl.textContent = `切割中 ${Math.round(bench.cutProgress * 100)}% · ${deg}°`;
 
           // As soon as finger swipes across the stone (>=78%), crack it open immediately mid-swipe!
           if (bench.cutProgress >= 0.78) {
@@ -5721,7 +5721,7 @@
       }
 
       const delta = newBid - curOffer;
-      const deltaTag = delta > 0 ? `📈 Up +${fmt(delta)}` : (delta < 0 ? `📉 Drop -${fmt(-delta)}` : 'Hold');
+      const deltaTag = delta > 0 ? `📈 加價 +${fmt(delta)}` : (delta < 0 ? `📉 降價 -${fmt(-delta)}` : 'Hold');
       const suffix = rivalObj
         ? ` (${deltaTag} → Bid ${fmt(newBid)} · 價值 ${fmt(rivalObj.wealth)})`
         : ` (${deltaTag} → Bid ${fmt(newBid)})`;
@@ -5908,7 +5908,7 @@
         sfx.probeKnock('hollow');
         bench.shake = 1.6;
         const hintEl = document.getElementById('benchTouchHint');
-        if (hintEl) hintEl.textContent = '💥 Fractured! Sell now or click "Slice Now!" above.';
+        if (hintEl) hintEl.textContent = '💥 裂開了！快賣出或點擊上方「立即切開！」';
         return;
       }
 
@@ -5943,7 +5943,7 @@
         if (spot.depth >= 3 && !isShatterTap) {
           sfx.probeKnock(spot.outcome === 'gem' ? 'jade' : 'hollow');
           const hintEl = document.getElementById('benchTouchHint');
-          if (hintEl) hintEl.textContent = '🔨 Max depth here! Rotate to tap elsewhere or slice!';
+          if (hintEl) hintEl.textContent = '🔨 此處已達最大深度！請旋轉敲別處或直接切開！';
           return;
         }
         spot.depth = Math.min(3, spot.depth + 1);
@@ -6176,7 +6176,7 @@
           const hasCracks = !bench.isPreview && !st.cut && !st.laserCleaved && ((st.crackCount || 0) > 0 || st.shattered);
           lBtn.classList.toggle('hidden', !hasCracks);
           if (hasCracks) {
-            lBtn.textContent = st.shattered ? '✨ Laser Fix! Save 35% Value' : '✨ Laser Fix! Protect Value';
+            lBtn.textContent = st.shattered ? '✨ Laser Fix! Save 35% Value' : '✨ 雷射修復！鎖住價值';
           }
         }
         if (bench.phase === 'preview') {
@@ -6187,7 +6187,7 @@
           document.getElementById('benchStonePill').textContent = `${crust.name} · ${fmt(st.price)}`;
           primaryBtn.disabled = !canBuy;
           primaryBtn.textContent = canBuy ? `💰 買下原石 (${fmt(st.price)})` : '💸 Low Cash (Loan / Restock)';
-          hintEl.textContent = st.xrayResult || '🖱️ Drag / 👆 Swipe 360°';
+          hintEl.textContent = st.xrayResult || '🖱️ 拖曳／👆 滑動 360° 觀察';
 
         } else if (bench.phase === 'wash') {
           const pct = Math.round((st.washProg || 0) * 100);
@@ -6205,11 +6205,11 @@
             if (st.shattered || cPct >= 20) {
               document.getElementById('benchStonePill').textContent = st.shattered
                 ? `💥 Cracked Open! (Fractured)`
-                : `🔨 Chipping · 20% / 20%`;
+                : `🔨 開窗中 · 20% / 20%`;
             } else if (cPct > 0) {
               document.getElementById('benchStonePill').textContent = crCnt > 0
-                ? `🔨 Chipping · ${cPct}% / 20% (Cracked!)`
-                : `🔨 Chipping · ${cPct}% / 20%`;
+                ? `🔨 開窗中 · ${cPct}% / 20% （已出現裂紋！）`
+                : `🔨 開窗中 · ${cPct}% / 20%`;
             } else {
               const wOut = st.washOutcome || 'clean';
               if (!st._washQuestDone) {
@@ -6219,7 +6219,7 @@
               document.getElementById('benchStonePill').textContent = wOut === 'dull'
                 ? `🌑 Dull Crust · Tap stone to chip (Max 20%)`
                 : (wOut === 'same'
-                  ? `🪨 Stubborn Crust · Tap stone to chip (Max 20%)`
+                  ? `🪨 頑固皮殼 · 點擊石頭開窗（最多 20%）`
                   : `✨ 沖洗完成！點擊石頭開窗（最多 20%）`);
             }
             primaryBtn.disabled = false;
@@ -6229,15 +6229,15 @@
             } else if (crCnt >= 2) {
               hintEl.textContent = '⚠️ Cracks are spreading fast! One more tap may shatter it!';
             } else if (crCnt >= 1) {
-              hintEl.textContent = '⚠️ Fracture spotted! Drag 360° to inspect or stop tapping.';
+              hintEl.textContent = '⚠️ 發現裂紋！請 360° 檢查或停止敲擊。';
             } else {
-              hintEl.textContent = '🔨 點擊原石開窗窺探內部！  🖱️ Drag / 👆 Swipe 360°';
+              hintEl.textContent = '🔨 點擊原石開窗窺探內部！  🖱️ 拖曳／👆 滑動 360° 觀察';
             }
           } else {
             document.getElementById('benchStonePill').textContent = `${crust.name} · 成本 ${fmt(st.price)}`;
             primaryBtn.disabled = false;
             primaryBtn.textContent = '💧 高壓沖洗！';
-            hintEl.textContent = '🖱️ Drag / 👆 Swipe to rotate | Click 高壓沖洗！';
+            hintEl.textContent = '🖱️ 拖曳／👆 滑動旋轉 ｜ 點擊 高壓沖洗！';
           }
         } else if (bench.phase === 'aim_cut') {
           primaryBtn.classList.add('hidden');
@@ -6297,7 +6297,7 @@
         const roi = st.price > 0 ? st.finalValue / st.price : 0;
 
         document.getElementById('benchStonePill').textContent = st.craftObj
-          ? `③ 雕刻ed · ${st.craftObj.emoji} ${st.craftObj.name}`
+          ? `③ 已雕刻 · ${st.craftObj.emoji} ${st.craftObj.name}`
           : `${minDef.name} · 成本 ${fmt(st.price)}`;
 
         const dispGrade = st.craftObj ? st.craftObj.grade : minDef.grade;
@@ -6315,7 +6315,7 @@
         if (st.price <= 0 && st.finalValue > 0) {
           roiEl.textContent = '🎁 新手體驗'; roiEl.className = 'shrink-0 text-xs font-mono font-bold text-emerald-400';
         } else if (st.finalValue === 0) {
-          roiEl.textContent = '0x Bust'; roiEl.className = 'shrink-0 text-xs font-mono font-bold text-red-400';
+          roiEl.textContent = '0x 切垮'; roiEl.className = 'shrink-0 text-xs font-mono font-bold text-red-400';
         } else if (roi >= 10) {
           roiEl.textContent = `${Math.round(roi)}x TREASURE!`; roiEl.className = 'shrink-0 text-xs font-mono font-black text-amber-400';
         } else if (roi >= 1) {
@@ -6380,14 +6380,14 @@
           const topC = crafted.slice().sort((a, b) => b.val - a.val)[0];
           const allFailed = crafted.every(c => c.failed);
           const cb = document.getElementById('craftGradeBadge');
-          cb.textContent = allFailed ? (topC.label || 'Flawed') : topC.grade;
+          cb.textContent = allFailed ? (topC.label || '有瑕疵') : topC.grade;
           cb.className = allFailed
             ? 'px-2.5 py-0.5 rounded font-mono text-xs font-black bg-rose-600/85 text-white'
             : `px-2.5 py-0.5 rounded font-mono text-sm font-black grade-${topC.grade}`;
           document.getElementById('craftNameLbl').textContent = allFailed
-            ? `${topC.label || 'Flawed'} Carve — Salvage or Auction`
-            : `Carved ${crafted.length} Masterpiece${crafted.length > 1 ? 's' : ''}!`;
-          document.getElementById('craftFlavorLbl').textContent = crafted.map(c => `${c.emoji} ${c.name} (${c.failed ? (c.label || 'Flawed') : c.grade} ${fmt(c.val)})`).join(' · ');
+            ? `${topC.label || '有瑕疵'} Carve — Salvage or Auction`
+            : `已雕刻 ${crafted.length} 件精品！`;
+          document.getElementById('craftFlavorLbl').textContent = crafted.map(c => `${c.emoji} ${c.name} (${c.failed ? (c.label || '有瑕疵') : c.grade} ${fmt(c.val)})`).join(' · ');
         } else {
           craftCard.classList.add('hidden');
         }
@@ -6440,8 +6440,8 @@
         }
 
         document.getElementById('btnSellGem').textContent = st.finalValue > 0
-          ? (st.craftObj ? `💰 Auction Crafts (+${fmt(st.finalValue)})` : `💰 立即賣出 (+${fmt(st.finalValue)})`)
-          : '🗑️ Toss Scrap ($0)';
+          ? (st.craftObj ? `💰 拍賣精品 (+${fmt(st.finalValue)})` : `💰 立即賣出 (+${fmt(st.finalValue)})`)
+          : '🗑️ 丟棄廢料 ($0)';
 
         const keepBtn = document.getElementById('btnKeepGallery');
         if (keepBtn) { keepBtn.disabled = st.finalValue === 0; keepBtn.classList.toggle('opacity-40', st.finalValue === 0); }
@@ -6513,7 +6513,7 @@
       return `<div class="p-2.5 rounded-xl bg-[var(--background,#0d1117)] border border-[var(--border,#263042)] space-y-1">
         <div class="flex items-center justify-between text-[11px] font-black text-amber-300">
           <span>🪨 Run Cut History (${list.length} Geodes)</span>
-          <span class="text-[10px] font-normal text-slate-400">Scroll to view</span>
+          <span class="text-[10px] font-normal text-slate-400">上下捲動查看</span>
         </div>
         <div class="max-h-[135px] overflow-y-auto scroll-ios pr-1">${rows}</div>
       </div>`;
@@ -6812,14 +6812,14 @@
            `).join('')}
          </div>
          <div class="grid grid-cols-3 gap-1.5 text-center font-mono text-[11px]">
-           <div class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-amber-500/40"><div class="text-slate-400 text-[10px]">Score</div><div class="text-amber-300 font-black text-base">${computeOverallScore(netWorth)}</div></div>
+           <div class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-amber-500/40"><div class="text-slate-400 text-[10px]">總分</div><div class="text-amber-300 font-black text-base">${computeOverallScore(netWorth)}</div></div>
            <div class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-sky-500/40"><div class="text-slate-400 text-[10px]">原石圖鑑</div><div class="text-sky-300 font-black text-base">${Object.keys(game.discovered||{}).length}/${MINERALS.length}</div></div>
            <div class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-fuchsia-500/40"><div class="text-slate-400 text-[10px]">雕刻圖鑑</div><div class="text-fuchsia-300 font-black text-base">${Object.keys(game.craftDiscovered||{}).length}/${CRAFT_TYPES.length}</div></div>
          </div>
          ${renderCutHistoryHtml()}
          ${renderCraftHistoryHtml()}
          <div class="p-3 rounded-xl bg-[var(--background,#0d1117)] border border-[var(--border,#263042)]">
-           <div class="text-[11px] font-bold text-[var(--muted-foreground,#94a3b8)] mb-1">All-Time High Scores</div>
+           <div class="text-[11px] font-bold text-[var(--muted-foreground,#94a3b8)] mb-1">歷史最高紀錄</div>
            ${hofRows}
          </div>`,
         [
@@ -6853,7 +6853,7 @@
           { label: '🏛️ Sell Vault', cls: 'flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs cursor-pointer', onClick: () => switchView('gallery') }
         ];
         if (canLoan) {
-          btns.push({ label: `🏦 Borrow ${fmt(offer.borrow)}`, cls: 'flex-1 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs cursor-pointer', onClick: () => takeLoanShark() });
+          btns.push({ label: `🏦 借入 ${fmt(offer.borrow)}`, cls: 'flex-1 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs cursor-pointer', onClick: () => takeLoanShark() });
         }
         btns.push({ label: '✨ +$2,500 Sponsor', cls: 'flex-1 py-2.5 rounded-xl bg-amber-500 text-black font-black text-xs cursor-pointer', onClick: claimSponsorAd });
         btns.push({ label: '💥 Declare Bankruptcy', cls: 'px-3 py-2.5 rounded-xl bg-red-600/20 hover:bg-red-600/35 text-red-300 border border-red-500/40 font-bold text-xs cursor-pointer', onClick: () => showBankruptcyEnd() });
@@ -6862,7 +6862,7 @@
           'Sell vault items, get a sponsor, or borrow?',
           `<div class="p-3 rounded-xl bg-[var(--background,#0d1117)] border border-amber-500/40 space-y-1 text-xs font-mono">
              <div class="flex justify-between"><span>Cash</span><strong class="text-red-400">${fmt(game.cash)}</strong></div>
-             <div class="flex justify-between"><span>Cheapest Geode</span><strong class="text-amber-400">${fmt(minOnShelf)}</strong></div>
+             <div class="flex justify-between"><span>最便宜原石</span><strong class="text-amber-400">${fmt(minOnShelf)}</strong></div>
              <div class="flex justify-between"><span>Vault (${game.showcase.length})</span><strong class="text-emerald-400">${fmt(showcaseVal)}</strong></div>
              ${canLoan ? `<div class="flex justify-between text-rose-300"><span>Bank Advance</span><strong>${fmt(offer.borrow)} (Repay tonight: ${fmt(offer.repay)})</strong></div>` : ''}
            </div>
@@ -6875,17 +6875,17 @@
       // No showcase gems, but can still borrow from Loan Shark!
       if (canLoan) {
         showModal(
-          '🏦 Out of Cash · Bank Advance',
+          '🏦 現金不足 · 銀行預借',
           '"One lucky geode turns it all around—need an advance?"',
           `<div class="p-3 rounded-xl bg-[var(--background,#0d1117)] border border-rose-500/45 space-y-1.5 text-xs font-mono">
              <div class="flex justify-between"><span>Cash</span><strong class="text-red-400">${fmt(game.cash)}</strong></div>
-             <div class="flex justify-between"><span>Instant Cash</span><strong class="text-emerald-400">+${fmt(offer.borrow)}</strong></div>
-             <div class="flex justify-between"><span>Due Tonight</span><strong class="text-rose-400">${fmt(offer.repay)}</strong></div>
-             <div class="flex justify-between text-[var(--muted-foreground,#94a3b8)]"><span>Interest Rate</span><strong>${offer.ratePct}% (5%~30%)</strong></div>
+             <div class="flex justify-between"><span>立刻入帳</span><strong class="text-emerald-400">+${fmt(offer.borrow)}</strong></div>
+             <div class="flex justify-between"><span>今晚應還</span><strong class="text-rose-400">${fmt(offer.repay)}</strong></div>
+             <div class="flex justify-between text-[var(--muted-foreground,#94a3b8)]"><span>利率</span><strong>${offer.ratePct}% (5%~30%)</strong></div>
            </div>
-           <p class="text-xs text-rose-300 font-bold">Warning: Failing to pay tonight's Stall Fee + Debt triggers bankruptcy!</p>`,
+           <p class="text-xs text-rose-300 font-bold">警告：今晚若無法支付攤位費＋負債將宣告破產！</p>`,
           [
-            { label: `🏦 Borrow ${fmt(offer.borrow)}`, cls: 'flex-1 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs cursor-pointer', onClick: () => takeLoanShark() },
+            { label: `🏦 借入 ${fmt(offer.borrow)}`, cls: 'flex-1 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs cursor-pointer', onClick: () => takeLoanShark() },
             { label: '💥 Declare Bankruptcy', cls: 'px-3.5 py-2.5 rounded-xl bg-red-600/20 hover:bg-red-600/35 text-red-300 border border-red-500/40 font-bold text-xs cursor-pointer', onClick: () => showBankruptcyEnd() }
           ]
         );
@@ -6900,11 +6900,11 @@
           'Can\'t afford any geode on shelf',
           `<div class="p-3 rounded-xl bg-[var(--background,#0d1117)] border border-amber-500/40 space-y-1 text-xs font-mono">
              <div class="flex justify-between"><span>Cash</span><strong class="text-amber-400">${fmt(game.cash)}</strong></div>
-             <div class="flex justify-between"><span>TodayCheapest Geode</span><strong class="text-red-400">${fmt(minOnShelf)}</strong></div>
+             <div class="flex justify-between"><span>Today最便宜原石</span><strong class="text-red-400">${fmt(minOnShelf)}</strong></div>
            </div>
            <p class="text-xs">You can end the day early for tomorrow's market, or restart.</p>`,
           [
-            { label: '🌙 End Day Early', cls: 'flex-1 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-xs cursor-pointer', onClick: () => endDayFlow() },
+            { label: '🌙 提早結束今天', cls: 'flex-1 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-xs cursor-pointer', onClick: () => endDayFlow() },
             { label: '💥 Declare Bankruptcy', cls: 'px-3.5 py-2.5 rounded-xl bg-red-600/20 hover:bg-red-600/35 text-red-300 border border-red-500/40 font-bold text-xs cursor-pointer', onClick: () => showBankruptcyEnd() }
           ]
         );
@@ -6943,7 +6943,7 @@
           if (p < r.repayProb) {
             game.cash += due;
             r.wealth = Math.max(50000, r.wealth - due);
-            rivalPayLines.push(`<div class="flex justify-between text-emerald-300"><span>${r.emoji} ${r.name} repaid loan with interest</span><strong>+${fmt(due)}</strong></div>`);
+            rivalPayLines.push(`<div class="flex justify-between text-emerald-300"><span>${r.emoji} ${r.name} 連本帶利還清借款</span><strong>+${fmt(due)}</strong></div>`);
           } else if (p < r.repayProb + 0.25) {
             const half = Math.round(due * 0.5);
             game.cash += half;
@@ -7052,14 +7052,14 @@
              `).join('')}
            </div>
            <div class="grid grid-cols-3 gap-1.5 text-center font-mono text-[11px]">
-             <div class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-amber-500/40"><div class="text-slate-400 text-[10px]">Score</div><div class="text-amber-300 font-black text-base">${computeOverallScore(netWorth)}</div></div>
+             <div class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-amber-500/40"><div class="text-slate-400 text-[10px]">總分</div><div class="text-amber-300 font-black text-base">${computeOverallScore(netWorth)}</div></div>
              <div class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-sky-500/40"><div class="text-slate-400 text-[10px]">原石圖鑑</div><div class="text-sky-300 font-black text-base">${Object.keys(game.discovered||{}).length}/${MINERALS.length}</div></div>
              <div class="p-2 rounded-xl bg-[var(--background,#0d1117)] border border-fuchsia-500/40"><div class="text-slate-400 text-[10px]">雕刻圖鑑</div><div class="text-fuchsia-300 font-black text-base">${Object.keys(game.craftDiscovered||{}).length}/${CRAFT_TYPES.length}</div></div>
            </div>
            ${renderCutHistoryHtml()}
            ${renderCraftHistoryHtml()}
            <div class="p-3 rounded-xl bg-[var(--background,#0d1117)] border border-[var(--border,#263042)]">
-             <div class="text-[11px] font-bold text-[var(--muted-foreground,#94a3b8)] mb-1">All-Time High Scores</div>
+             <div class="text-[11px] font-bold text-[var(--muted-foreground,#94a3b8)] mb-1">歷史最高紀錄</div>
              ${hofRows}
            </div>`,
           [
@@ -7086,7 +7086,7 @@
             `Short ${fmt(totalBill - game.cash)}`,
             `<div class="p-3 rounded-xl bg-[var(--background,#0d1117)] border border-red-500/40 space-y-1 text-xs font-mono">
                <div class="flex justify-between"><span>Tonight's Fee</span><strong class="text-amber-400">${fmt(fee)}</strong></div>
-               ${debt > 0 ? `<div class="flex justify-between"><span>Bank Debt</span><strong class="text-rose-400">${fmt(debt)}</strong></div>` : ''}
+               ${debt > 0 ? `<div class="flex justify-between"><span>銀行負債</span><strong class="text-rose-400">${fmt(debt)}</strong></div>` : ''}
                <div class="flex justify-between border-t border-[var(--border,#263042)] pt-1"><span>Total Due</span><strong class="text-red-400">${fmt(totalBill)}</strong></div>
                <div class="flex justify-between"><span>Cash</span><strong class="text-emerald-400">${fmt(game.cash)}</strong></div>
                <div class="flex justify-between"><span>Vault (${game.showcase.length})</span><strong class="text-emerald-400">${fmt(showcaseVal)}</strong></div>
@@ -7128,22 +7128,22 @@
       updateHeader();
       if (nextMkt) sfx.gradeChime('UR', 1000);
 
-      const closedLabel = game.energy <= 0 ? '🕕 18:00 Market Closed' : `${formatClock(getCurrentHour())} End Day`;
+      const closedLabel = game.energy <= 0 ? '🕕 18:00 已收市' : `${formatClock(getCurrentHour())} 結束今天`;
       showModal(
         `${closedLabel} · Day ${game.day}${nextMkt ? ' · New Market Unlocked!' : ''}`,
-        nextMkt ? `Tomorrow 08:00: ${nextMkt.name}!` : 'Rest up—opens 08:00 tomorrow!',
+        nextMkt ? `明日 08:00：${nextMkt.name}!` : 'Rest up—opens 08:00 tomorrow!',
         `<div class="p-3 rounded-xl bg-[var(--background,#0d1117)] border border-[var(--border,#263042)] space-y-1.5 text-xs font-mono">
-           ${fee > 0 ? `<div class="flex justify-between"><span>Stall Fee Paid</span><strong class="text-red-400">-${fmt(fee)}</strong></div>` : ''}
+           ${fee > 0 ? `<div class="flex justify-between"><span>已付攤位費</span><strong class="text-red-400">-${fmt(fee)}</strong></div>` : ''}
            ${rivalPayLines.length ? `<div class="space-y-1 pb-1 border-b border-[var(--border,#263042)]">${rivalPayLines.join('')}</div>` : ''}
            ${debt > 0 ? `<div class="flex justify-between"><span>Debt Repaid</span><strong class="text-rose-400">-${fmt(debt)}</strong></div>` : ''}
-           <div class="flex justify-between"><span>Cash Left</span><strong class="text-emerald-400">${fmt(game.cash)}</strong></div>
-           <div class="flex justify-between"><span>Days Left</span><strong class="text-amber-400">${game.endless ? 'Endless' : `${daysLeft} days to finale`}</strong></div>
+           <div class="flex justify-between"><span>剩餘現金</span><strong class="text-emerald-400">${fmt(game.cash)}</strong></div>
+           <div class="flex justify-between"><span>剩餘天數</span><strong class="text-amber-400">${game.endless ? 'Endless' : `${daysLeft} 天後決賽`}</strong></div>
          </div>
          ${nextMkt ? `<div class="p-3 rounded-xl bg-amber-500/10 border border-amber-500/35 text-xs">
            <div class="font-black text-amber-300 mb-0.5">🔓 Day ${game.day + 1} Unlocked: ${nextMkt.name}</div>
-           <div class="text-[var(--muted-foreground,#94a3b8)]">20 higher-stakes geodes await—one big hit changes everything!</div>
+           <div class="text-[var(--muted-foreground,#94a3b8)]">20 顆高價原石等著你——一刀翻身就看今天！</div>
          </div>` : ''}`,
-        [{ label: `🕗 Next Morning 08:00 (Day ${game.day + 1}) →`, cls: 'w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer', onClick: () => CG.requestAd('midgame', () => advanceMorning(), 'Day Summary Break') }]
+        [{ label: `🕗 明早 08:00（Day ${game.day + 1}) →`, cls: 'w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer', onClick: () => CG.requestAd('midgame', () => advanceMorning(), 'Day Summary Break') }]
       );
     }
 
@@ -7179,14 +7179,14 @@
 
       const rows = [
         `<div class="flex justify-between"><span>Cash</span><strong class="text-emerald-400">${fmt(game.cash)}</strong></div>`,
-        `<div class="flex justify-between"><span>Bank Debt</span><strong class="${debt > 0 ? 'text-rose-400' : 'text-slate-400'}">${fmt(debt)}</strong></div>`,
-        `<div class="flex justify-between border-t border-[var(--border,#263042)] pt-1"><span>Current Rate</span><strong class="text-amber-300">${curRate}% (Rises with debt, max 30%)</strong></div>`
+        `<div class="flex justify-between"><span>銀行負債</span><strong class="${debt > 0 ? 'text-rose-400' : 'text-slate-400'}">${fmt(debt)}</strong></div>`,
+        `<div class="flex justify-between border-t border-[var(--border,#263042)] pt-1"><span>目前利率</span><strong class="text-amber-300">${curRate}% (隨負債提高，最高 30%)</strong></div>`
       ];
 
       const btns = [];
       if (debt > 0 && game.cash >= debt) {
         btns.push({
-          label: `💸 Repay Full (-${fmt(debt)} · Reset to 5%)`,
+          label: `💸 還款 Full (-${fmt(debt)} · 重置為 5%)`,
           cls: 'w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs cursor-pointer shadow',
           onClick: () => repayLoanShark(debt)
         });
@@ -7198,12 +7198,12 @@
         });
       }
       btns.push({
-        label: `🏦 Borrow ${fmt(small.borrow)} (${small.ratePct}% · Repay ${fmt(small.repay)})`,
+        label: `🏦 借入 ${fmt(small.borrow)} (${small.ratePct}% · Repay ${fmt(small.repay)})`,
         cls: 'w-full py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs cursor-pointer',
         onClick: () => takeLoanShark(1)
       });
       btns.push({
-        label: `🔥 Big Advance ${fmt(big.borrow)} (${big.ratePct}% · Repay ${fmt(big.repay)})`,
+        label: `🔥 大額預借 ${fmt(big.borrow)} (${big.ratePct}% · Repay ${fmt(big.repay)})`,
         cls: 'w-full py-2.5 rounded-xl bg-gradient-to-r from-rose-700 to-amber-600 hover:from-rose-600 hover:to-amber-500 text-white font-black text-xs cursor-pointer',
         onClick: () => takeLoanShark(3)
       });
@@ -7213,10 +7213,10 @@
       });
 
       showModal(
-        '🏦 Bank Advance · Borrow Anytime (5%–30%)',
-        debt > 0 ? `Current Debt: ${fmt(debt)}` : 'Quick working capital—repay anytime!',
+        '🏦 銀行預借 · 隨時週轉 (5%–30%)',
+        debt > 0 ? `目前負債：${fmt(debt)}` : '快速週轉金，隨時可還清！',
         `<div class="p-3 rounded-xl bg-[var(--background,#0d1117)] border border-rose-500/45 space-y-1.5 text-xs font-mono">${rows.join('')}</div>
-         <p class="text-xs text-amber-200">Borrow or repay anytime. Rate rises with debt (5%–30%); repaying resets it to 5%!</p>`,
+         <p class="text-xs text-amber-200">隨時可借可還。利率隨負債上升（5%–30%），還清後重置為 5%！</p>`,
         btns
       );
     }
@@ -7252,7 +7252,7 @@
       game.cash -= amt;
       r.wealth += amt;
       r.owesPlayer = Math.round(amt * (1 + r.borrowFromPlayerRate));
-      r.lastEvent = `Borrowed ${fmt(amt)} from you—promises ${fmt(r.owesPlayer)} tonight!`;
+      r.lastEvent = `向你借了 ${fmt(amt)}，承諾今晚還你 ${fmt(r.owesPlayer)}！`;
       game.rivalFeed = `💰 You lent ${fmt(amt)} to ${r.name} (${fmt(r.owesPlayer)} due tonight)!`;
       saveGame(); sfx.cash(); updateHeader(); renderMarket();
       showRivalsModal();
@@ -7266,7 +7266,7 @@
       r.wealth -= amt;
       game.cash += amt;
       r.playerOwes = Math.round(amt * (1 + r.lendToPlayerRate));
-      r.lastEvent = `Lent you ${fmt(amt)}—expects ${fmt(r.playerOwes)} tonight!`;
+      r.lastEvent = `借給你 ${fmt(amt)}，今晚應還 ${fmt(r.playerOwes)}！`;
       game.rivalFeed = `🤝 Borrowed ${fmt(amt)} from ${r.name} (${fmt(r.playerOwes)} due)!`;
       saveGame(); sfx.cash(); updateHeader(); renderMarket();
       showRivalsModal();
@@ -7280,7 +7280,7 @@
       game.cash -= pay;
       r.wealth += pay;
       r.playerOwes = 0;
-      r.lastEvent = `Received your early ${fmt(pay)} repayment!`;
+      r.lastEvent = `已收到你提前歸還的 ${fmt(pay)}！`;
       game.rivalFeed = `💸 Repaid ${fmt(pay)} to ${r.name}!`;
       saveGame(); sfx.cash(); updateHeader(); renderMarket();
       showRivalsModal();
@@ -7392,7 +7392,7 @@
       }).join('');
 
       const topBanner = !raceStarted
-        ? `<div class="p-2.5 rounded-xl bg-amber-500/15 border border-amber-400/50 text-amber-200 text-xs font-bold leading-snug">🏁 Pre-Race Preview — 完成並賣出免費新手原石後，立即展開排名賽並解鎖對手借貸！</div>`
+        ? `<div class="p-2.5 rounded-xl bg-amber-500/15 border border-amber-400/50 text-amber-200 text-xs font-bold leading-snug">🏁 開賽前預覽 — 完成並賣出免費新手原石後，立即展開排名賽並解鎖對手借貸！</div>`
         : `<div class="p-2 rounded-xl bg-slate-800/70 border border-white/10 text-[10px] text-slate-200 font-mono leading-snug">
             <div><span class="text-emerald-300 font-black">⬇️ 借入 +$</span> = 立刻拿現金（今晚連本帶利還 +30%）</div>
             <div><span class="text-sky-300 font-black">⬆️ 借出 -$</span> = 投資借給對手（今晚回收賺 +30%）</div>
@@ -7595,7 +7595,7 @@
       if (pnlEl) {
         const startC = typeof game.dayStartCash === 'number' ? game.dayStartCash : STARTING_CASH;
         const pnl = Math.round((game.cash - (game.debt || 0)) - startC);
-        pnlEl.textContent = pnl >= 0 ? `今日 +${fmt(pnl)}` : `Today -${fmt(Math.abs(pnl))}`;
+        pnlEl.textContent = pnl >= 0 ? `今日 +${fmt(pnl)}` : `今日 -${fmt(Math.abs(pnl))}`;
         pnlEl.className = pnl > 0
           ? 'px-1.5 py-0.5 rounded text-[10px] font-black bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 whitespace-nowrap'
           : (pnl < 0
@@ -7605,7 +7605,7 @@
       const loanBtn = document.getElementById('btnLoanShark');
       if (loanBtn) {
         if (game.debt > 0 && game.cash >= game.debt) {
-          loanBtn.textContent = `💸 Repay ${fmt(game.debt)}`;
+          loanBtn.textContent = `💸 還款 ${fmt(game.debt)}`;
           loanBtn.className = 'px-2 py-0.5 rounded-md bg-emerald-500/25 hover:bg-emerald-500/40 border border-emerald-400/60 text-emerald-200 font-black text-[10px] cursor-pointer whitespace-nowrap';
         } else if (game.debt > 0) {
           loanBtn.textContent = `🏦 Debt ${fmt(game.debt)}`;
@@ -7619,7 +7619,7 @@
       const tonightBill = getTonightBill(game.day);
       if (feeLbl) {
         if (tonightBill > 0) {
-          feeLbl.textContent = game.debt > 0 ? `Fee: ${fmt(tonightBill)}` : `今晚攤位費 ${fmt(tonightBill)}`;
+          feeLbl.textContent = game.debt > 0 ? `攤位費：${fmt(tonightBill)}` : `今晚攤位費 ${fmt(tonightBill)}`;
           feeLbl.className = game.cash < tonightBill ? 'text-red-400 font-black animate-pulse whitespace-nowrap' : 'text-amber-400 font-bold whitespace-nowrap';
         } else {
           feeLbl.textContent = 'Final Day: No Fee!';
@@ -7751,7 +7751,7 @@
       document.getElementById(elId).innerHTML = `<div class="rounded-2xl p-3 border border-amber-400/50 bg-gradient-to-r from-amber-500/10 to-fuchsia-500/10">
         <div class="flex justify-between items-end text-xs"><span class="font-black text-amber-300">📖 ${label} ${t.found}/${t.total}</span><span class="font-mono font-black text-amber-200">${pct}%</span></div>
         <div class="h-2.5 rounded-full bg-black/40 mt-1.5 overflow-hidden"><div class="h-full rounded-full" style="width:${pct}%;background:linear-gradient(90deg,#f59e0b,#e879f9)"></div></div>
-        <div class="text-[11px] mt-1.5 text-slate-300">${nxt ? `Collect ${Math.max(0, nxt.n - t.found)} more → 🎁 ${fmt(nxt.r)}` : '🏆 All milestones claimed!'}${nw ? ` · 🆕 New ${nw}` : ''}</div></div>`;
+        <div class="text-[11px] mt-1.5 text-slate-300">${nxt ? `再收集 ${Math.max(0, nxt.n - t.found)} 個 → 🎁 ${fmt(nxt.r)}` : '🏆 All milestones claimed!'}${nw ? ` · 🆕 新 ${nw}` : ''}</div></div>`;
     }
 
     const CRAFT_SETS = [
@@ -7795,11 +7795,11 @@
             <img src="${imgUrl}" class="w-44 h-28 rounded-2xl bg-[#10141b] border border-white/10" />
             <p class="text-xs text-slate-300 leading-relaxed text-center">${m.desc}${cf ? ` <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-black/40 border border-white/10 text-[10px] font-bold"><span class="w-2 h-2 rounded-full" style="background:${cf.hex}"></span>${cf.name}</span>` : ''}</p>
             <div class="w-full grid grid-cols-3 gap-2 text-center text-xs">
-              <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[10px]">Times Cut</div><div class="font-mono font-black text-emerald-300">${cnt}</div></div>
+              <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[10px]">切開次數</div><div class="font-mono font-black text-emerald-300">${cnt}</div></div>
               <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[10px]">Density</div><div class="font-mono font-black">${m.density}</div></div>
-              <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[10px]">Value Mult</div><div class="font-mono font-black text-amber-300">${m.baseVal === 0 ? '0x' : GRADE_VAL_RANGES[m.grade][0] + '–' + GRADE_VAL_RANGES[m.grade][1] + 'x'}</div></div>
+              <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[10px]">價值倍率</div><div class="font-mono font-black text-amber-300">${m.baseVal === 0 ? '0x' : GRADE_VAL_RANGES[m.grade][0] + '–' + GRADE_VAL_RANGES[m.grade][1] + 'x'}</div></div>
             </div>
-            ${renderResearchTaskTable(gInfo, '📋 Research Tasks')}
+            ${renderResearchTaskTable(gInfo, '📋 研究 Tasks')}
           </div>`, [{ label: '關閉', cls: 'w-full py-2.5 rounded-xl bg-amber-500 text-black font-black text-sm cursor-pointer' }]);
       } else {
         const cr = CRAFT_MAP[id];
@@ -7844,19 +7844,19 @@
             <div id="codexCraftHeroLbl" class="text-[11px] font-bold text-amber-300">${initMin ? initMin.name : ''}</div>
             <p class="text-[11px] text-slate-300 text-center">${cr.desc}</p>
             <div class="w-full grid grid-cols-3 gap-1.5 text-center text-xs">
-              <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[9px]">Carved</div><div class="font-mono font-black text-amber-300">${rec.count}</div></div>
+              <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[9px]">雕刻次數</div><div class="font-mono font-black text-amber-300">${rec.count}</div></div>
               <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[9px]">Colors</div><div class="font-mono font-black text-sky-300">${gotCnt}/${cFams.length}</div></div>
-              <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[9px]">Best Value</div><div class="font-mono font-black text-emerald-300">${fmt(rec.bestVal)}</div></div>
+              <div class="p-1.5 rounded-xl bg-black/30"><div class="text-slate-400 text-[9px]">最高 Value</div><div class="font-mono font-black text-emerald-300">${fmt(rec.bestVal)}</div></div>
             </div>
             <div class="w-full text-left space-y-1.5 p-2 rounded-xl bg-black/25 border border-white/10">
               <div class="flex items-center justify-between text-[10px]">
-                <span class="font-black text-amber-200">🎨 Color Collection (${gotCnt}/${cFams.length})</span>
+                <span class="font-black text-amber-200">🎨 色系收藏 (${gotCnt}/${cFams.length})</span>
                 <span class="font-bold ${missingNames.length ? 'text-slate-400' : 'text-emerald-400'}">${missingNames.length ? `${missingNames.length} missing` : '✨ All Collected!'}</span>
               </div>
               <div class="grid grid-cols-4 gap-1.5">${paletteGrid}</div>
-              ${missingNames.length ? `<div class="text-[9px] text-slate-400 leading-snug">Still missing: <span class="text-slate-200 font-bold">${missingNames.join(', ')}</span></div>` : ''}
+              ${missingNames.length ? `<div class="text-[9px] text-slate-400 leading-snug">尚未收集：<span class="text-slate-200 font-bold">${missingNames.join(', ')}</span></div>` : ''}
             </div>
-            ${renderResearchTaskTable(cInfo, '📋 Research Tasks')}
+            ${renderResearchTaskTable(cInfo, '📋 研究 Tasks')}
           </div>`, [{ label: '關閉', cls: 'w-full py-2.5 rounded-xl bg-amber-500 text-black font-black text-sm cursor-pointer' }]);
         document.querySelectorAll('[data-codex-variant]').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -7963,7 +7963,7 @@
         const tabs = document.querySelectorAll('.gal-tab');
         tabs.forEach(b => {
           const k = b.dataset.gt;
-          const base = ({ stone: '🪨 Geodes', craft: '🏺 Crafts', badges: '📋 Research' })[k] || k;
+          const base = ({ stone: '🪨 原石', craft: '🏺 雕刻', badges: '📋 研究' })[k] || k;
           const n = k === 'stone' ? codexNewCount('s') : k === 'craft' ? codexNewCount('c') : 0;
           b.textContent = base + (n ? ' 🆕' + n : '');
         });
@@ -8043,7 +8043,7 @@
         }`;
         card.innerHTML = `
           <div class="bg-[#10141b] h-24 flex items-center justify-center relative border-b border-[var(--border,#263042)]">
-            <canvas width="180" height="96" class="w-full h-full block" style="${unlocked ? '' : 'filter:brightness(0) invert(0.24) opacity(0.75)'}"></canvas>${!unlocked ? '<span class="absolute text-xl text-slate-300 font-black">?</span>' : ''}${_nw.s[m.id] ? '<span class="absolute top-1.5 left-1.5 text-[10px] font-black px-1.5 py-0.5 rounded bg-rose-500 text-white animate-pulse">NEW</span>' : ''}
+            <canvas width="180" height="96" class="w-full h-full block" style="${unlocked ? '' : 'filter:brightness(0) invert(0.24) opacity(0.75)'}"></canvas>${!unlocked ? '<span class="absolute text-xl text-slate-300 font-black">?</span>' : ''}${_nw.s[m.id] ? '<span class="absolute top-1.5 left-1.5 text-[10px] font-black px-1.5 py-0.5 rounded bg-rose-500 text-white animate-pulse">新</span>' : ''}
             <span class="absolute top-1.5 right-1.5 text-xs font-mono font-black px-2 py-0.5 rounded-md grade-${m.grade}">${m.grade}</span>
           </div>
           <div class="p-2 space-y-0.5">
@@ -8095,9 +8095,9 @@
                 ${_cInfo ? `<span class="px-1 rounded text-[9px] font-mono font-black ${_cInfo.complete ? 'bg-amber-400 text-black' : 'bg-sky-500/20 text-sky-300 border border-sky-400/35'}">${_cInfo.complete ? '★10' : 'Lv.' + _cInfo.level}</span>` : ''}
               </div>
             </div>
-            <div class="text-xs font-black truncate">${rec ? `${cr.emoji} ${cr.name}` : '???'}${_nw.c[cr.id] ? ' <span class="px-1 rounded bg-rose-500 text-white text-[9px] animate-pulse">NEW</span>' : ''}</div>
+            <div class="text-xs font-black truncate">${rec ? `${cr.emoji} ${cr.name}` : '???'}${_nw.c[cr.id] ? ' <span class="px-1 rounded bg-rose-500 text-white text-[9px] animate-pulse">新</span>' : ''}</div>
             ${_colorDots}
-            <div class="text-[10px] font-mono text-[var(--muted-foreground,#94a3b8)]">${rec ? `Best ${fmt(rec.bestVal)}` : `${_cFams.length} Colors`}</div>
+            <div class="text-[10px] font-mono text-[var(--muted-foreground,#94a3b8)]">${rec ? `最高 ${fmt(rec.bestVal)}` : `${_cFams.length} 色`}</div>
           `;
           if (rec) { card.style.cursor = 'pointer'; card.addEventListener('click', () => openCodexDetail('c', cr.id)); }
           crGrid.appendChild(card);
@@ -8125,7 +8125,7 @@
               <div class="flex items-center gap-1">${dots}</div>
             </div>
             <p class="text-xs text-[var(--muted-foreground,#94a3b8)]">${t.desc}</p>
-            <div class="text-xs font-mono text-amber-400">${isMax ? 'MAX' : 'Next: ' + t.labels[lvl]}</div>
+            <div class="text-xs font-mono text-amber-400">${isMax ? '滿級' : '下一級：' + t.labels[lvl]}</div>
           </div>
           <button ${canBuy ? '' : 'disabled'} class="w-full py-2 rounded-xl text-xs font-black transition ${
             isMax
@@ -8134,7 +8134,7 @@
                 ? 'bg-emerald-600 hover:bg-emerald-500 text-white cursor-pointer'
                 : 'bg-[var(--background,#0d1117)] text-[var(--muted-foreground,#94a3b8)] border border-[var(--border,#263042)] opacity-55'
           }">
-            ${isMax ? '✓ MAXED' : `升級 · ${fmt(cost)}`}
+            ${isMax ? '✓ 已滿級' : `升級 · ${fmt(cost)}`}
           </button>
         `;
         if (canBuy) {
@@ -8224,7 +8224,7 @@
       if (myRank === 1 && board[1]) {
         const lead = Math.max(0, Math.round(me.wealth - board[1].wealth));
         if (lead < 100) {
-          gapEl.textContent = 'TIE';
+          gapEl.textContent = '平手';
           subEl.textContent = `並列 #1 · ${board[1].name} ▾`;
         } else {
           gapEl.textContent = `+${fmtCompactMoney(lead)}`;
@@ -8262,15 +8262,15 @@
           endBtn.textContent = '🌙 18:00 Settle Day →';
           endBtn.className = 'px-2.5 py-1 rounded-md text-[11px] sm:text-xs font-black bg-amber-500 text-black border border-amber-300 shadow shadow-amber-500/40 animate-pulse cursor-pointer whitespace-nowrap';
         } else {
-          endBtn.textContent = '🌙 End Day';
+          endBtn.textContent = '🌙 結束今天';
           endBtn.className = 'px-2 py-1 rounded-md text-[11px] sm:text-xs font-black bg-amber-500/15 text-amber-300 border border-amber-500/40 hover:bg-amber-500/25 cursor-pointer whitespace-nowrap';
         }
       }
       const nxt = getNextMarket();
       const bill = getTonightBill(game.day);
       const gEl = document.getElementById('hdrGoal');
-      if (game.endless) gEl.textContent = `Endless · Fee: ${fmt(bill)}`;
-      else if (nxt) gEl.textContent = `Next: ${nxt.name} · Fee: ${fmt(bill)}`;
+      if (game.endless) gEl.textContent = `Endless · 攤位費：${fmt(bill)}`;
+      else if (nxt) gEl.textContent = `下一級：${nxt.name} · 攤位費：${fmt(bill)}`;
       else gEl.textContent = game.debt > 0 ? `Final Day! Keep ${fmt(game.debt)} to repay debt!` : `Final Day! Settle at 18:00 for final rank!`;
       updateHeaderRank();
     }
@@ -8467,8 +8467,8 @@
         }
 
         const washSameLines = [
-          '"Barely changed after washing… stubborn crust."',
-          '"Still foggy after washing—conservative bid."',
+          '"洗完幾乎沒變化…真是頑固皮殼。"',
+          '"洗完還是霧濛濛，我出保守價。"',
           '"Looks the same washed as unwashed—low bid."'
         ];
         const washDullLines = [
@@ -8558,10 +8558,10 @@
            <div class="flex justify-between"><span>你的成本</span><strong class="text-slate-300">${fmt(st.price)}</strong></div>
            <div class="flex justify-between"><span>售予 ${buyerLabel}</span><strong class="text-emerald-400">+${fmt(soldPrice)}</strong></div>
          </div>
-         <p class="text-xs text-slate-200 leading-relaxed">${buyerLabel} grins: "Slicing it open right now—wanna see what was inside?"</p>`,
+         <p class="text-xs text-slate-200 leading-relaxed">${buyerLabel} 笑著說：「我現在就切開，要看裡面是什麼嗎？」</p>`,
         [
           {
-            label: '👀 Watch Buyer Slice It!',
+            label: '👀 圍觀買家切開！',
             cls: 'w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer shadow',
             onClick: () => {
               if (!game.stats) game.stats = {};
@@ -8583,11 +8583,11 @@
               } else if (isSmart) {
                 game.stats.smartSells = (game.stats.smartSells || 0) + 1;
                 sfx.gradeChime('SSR', 1000);
-                verdictTag = '✅ SMART SELL!';
+                verdictTag = '✅ 漂亮出場！';
                 verdictBorder = 'border-emerald-500/60';
                 verdictDeltaCls = 'text-emerald-400';
-                verdictDeltaTxt = `Smart exit! You beat true value by +${fmt(diff)}`;
-                reaction = `${buyerLabel} sighs: "Nice timing... only [${minDef.grade} ${minDef.name}] inside. You win this round!"`;
+                verdictDeltaTxt = `賣得漂亮！高於真實價值 +${fmt(diff)}`;
+                reaction = `${buyerLabel} 嘆氣：「算你賣得巧…裡面只有 [${minDef.grade} ${minDef.name}]，這局算你贏！」`;
               } else if (isFair) {
                 sfx.gradeChime('SR', 500);
                 verdictTag = '⚖️ FAIR DEAL';
@@ -8616,12 +8616,12 @@
                 `<div class="p-3.5 rounded-xl bg-[var(--background,#0d1117)] border-2 ${verdictBorder} text-center space-y-1.5">
                    <span class="inline-block px-3 py-1 rounded-lg font-mono text-lg font-black grade-${minDef.grade}">${minDef.grade}</span>
                    <div class="text-base font-black text-slate-100">${minDef.name}</div>
-                   <div class="font-mono text-xl font-black ${actualVal > 0 ? 'text-amber-300' : 'text-slate-400'}">True Value ${fmt(actualVal)}</div>
+                   <div class="font-mono text-xl font-black ${actualVal > 0 ? 'text-amber-300' : 'text-slate-400'}">真實價值 ${fmt(actualVal)}</div>
                    <div class="text-[11px] font-mono ${verdictDeltaCls} font-bold">${verdictDeltaTxt}</div>
                  </div>
                  ${rivalImpactHtml}
                  <p class="text-xs leading-relaxed ${isGodFold ? 'text-amber-200' : (isSmart ? 'text-emerald-200' : (isFair ? 'text-slate-200' : 'text-rose-200'))} font-bold">${reaction}</p>`,
-                [{ label: 'Next Geode →', cls: 'w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer', onClick: onDone }]
+                [{ label: '下一顆原石 →', cls: 'w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer', onClick: onDone }]
               );
             }
           },
@@ -8669,7 +8669,7 @@
                  </div>
                  ${rivalImpactHtml}
                  <p class="text-xs font-bold leading-relaxed ${buyerWon ? 'text-rose-200' : 'text-emerald-200'}">${buyerWon ? `😭 ${buyerLabel} hit the 2nd cut for +${fmt(buyerVal - soldPrice)}!` : `😂 CRACK! ${buyerLabel} shattered it to $0—glad you sold for ${fmt(soldPrice)}!`}</p>`,
-                [{ label: 'Next Geode →', cls: 'w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer', onClick: onDone }]
+                [{ label: '下一顆原石 →', cls: 'w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer', onClick: onDone }]
               );
             }
           },
@@ -8936,7 +8936,7 @@
       });
     }
 
-    function showCraftSelectModal(justCarvedBatch = false, focusChunkIdx = null) {
+    function showCraftSelectModal(just雕刻次數Batch = false, focusChunkIdx = null) {
       const st = bench.stone;
       if (!st || !st.cut || st.finalValue <= 0 || st.polishCrack) return;
       if (!st.yieldChunks || !st.yieldChunks.length) generateYieldChunks(st);
@@ -8958,7 +8958,7 @@
         heroChunk = highChunks[0];
       }
 
-      if (justCarvedBatch && heroChunk) {
+      if (just雕刻次數Batch && heroChunk) {
         const g = heroChunk.crafted.grade;
         if (g === 'LR' || g === 'UR') {
           sfx.megaCrit(g === 'LR');
@@ -8998,7 +8998,7 @@
               </div>
             </div>
             <div class="font-black text-xs sm:text-base text-slate-100 leading-tight px-1 truncate">${cr.emoji} ${minDef.name} · ${cr.name}</div>
-            <div class="text-[10px] sm:text-xs font-mono text-amber-200/90">${cr.label || 'Standard Finish'}</div>
+            <div class="text-[10px] sm:text-xs font-mono text-amber-200/90">${cr.label || '標準成品'}</div>
             <div class="font-mono text-base sm:text-lg font-black text-emerald-400">Est. Value ${fmt(cr.val)}</div>
           </div>
         `;
@@ -9030,7 +9030,7 @@
                   ${badgeHtml}
                   <span class="font-black ${isFail ? 'text-rose-200' : 'text-amber-200'} truncate">${cr.emoji} ${cr.name}</span>
                 </div>
-                <div class="text-[10px] ${isFail ? 'text-rose-300/90' : 'text-slate-400'} font-mono">${isFail ? `Raw ${fmt(cr.rawVal || ch.baseVal)} → Damaged` : `${cr.label || 'Standard'} · ${ch.cm}${isHeroTier && highChunks.length > 1 ? ' · Tap' : ''}`}</div>
+                <div class="text-[10px] ${isFail ? 'text-rose-300/90' : 'text-slate-400'} font-mono">${isFail ? `毛料 ${fmt(cr.rawVal || ch.baseVal)} → 受損` : `${cr.label || 'Standard'} · ${ch.cm}${isHeroTier && highChunks.length > 1 ? ' · Tap' : ''}`}</div>
               </div>
             </div>
             <span class="font-mono font-black ${valCls} shrink-0">${fmt(cr.val)}</span>
@@ -9055,7 +9055,7 @@
         return `<div class="p-1.5 rounded-xl bg-[var(--background,#0d1117)] border ${selObj ? 'border-amber-400/55' : 'border-sky-500/35'} space-y-1">
           <div class="flex items-center justify-between text-[10px] leading-tight">
             <span class="font-black ${selObj ? 'text-amber-300' : 'text-sky-300'}">📐 ${ch.label}</span>
-            <span class="font-mono text-slate-400">Raw ${fmt(ch.baseVal)}</span>
+            <span class="font-mono text-slate-400">毛料 ${fmt(ch.baseVal)}</span>
           </div>
           <div class="grid grid-cols-2 gap-1">${optBtns}</div>
         </div>`;
@@ -9065,7 +9065,7 @@
       const failedChunks = st.yieldChunks.filter(c => c.crafted && c.crafted.failed && !c.salvaged);
       if (failedChunks.length > 0 && uncarved.length === 0) {
         btns.push({
-          label: `🛠️ 大師搶救（免費） (${failedChunks.length} Broken) — Recover Value!`,
+          label: `🛠️ 大師搶救（免費） (${failedChunks.length} 件受損）— 免費挽回價值！`,
           cls: 'w-full py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-emerald-500 text-black font-black text-xs cursor-pointer shadow',
           onClick: () => {
             CG.requestAd('rewarded', (ok) => {
@@ -9089,8 +9089,8 @@
       if (uncarved.length > 0) {
         btns.push({
           label: allSelected
-            ? `⚒️ Carve Now! (All ${uncarved.length} ${uncarved.length === 1 ? 'Block' : 'Blocks'})`
-            : `⚒️ Carve (${selectedCnt} / ${uncarved.length})`,
+            ? `⚒️ 立即雕刻！（全部 ${uncarved.length} ${uncarved.length === 1 ? 'Block' : 'Blocks'})`
+            : `⚒️ 雕刻 (${selectedCnt} / ${uncarved.length})`,
           cls: allSelected
             ? 'w-full py-2.5 rounded-xl bg-gradient-to-r from-fuchsia-600 to-amber-500 hover:brightness-110 text-white font-black text-sm cursor-pointer shadow-lg shadow-amber-500/25'
             : 'w-full py-2 rounded-xl bg-slate-700/70 text-slate-400 font-black text-xs cursor-not-allowed',
@@ -9106,7 +9106,7 @@
           }
         });
         btns.push({
-          label: '🎲 Auto-Pick',
+          label: '🎲 自動選款',
           cls: 'flex-1 min-w-[45%] py-2 rounded-xl bg-[#151b24] hover:border-amber-400/60 border border-[var(--border,#263042)] text-amber-200 font-bold text-xs cursor-pointer',
           onClick: () => {
             uncarved.forEach(ch => {
@@ -9118,7 +9118,7 @@
         });
       }
       btns.push({
-        label: uncarved.length === 0 ? `✅ All Carved! Auction Total (${fmt(st.finalValue)}) →` : `Back to Bench`,
+        label: uncarved.length === 0 ? `✅ 全部雕完！一鍵拍賣總額 (${fmt(st.finalValue)}) →` : `返回工作台`,
         cls: uncarved.length === 0
           ? 'w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-sm cursor-pointer'
           : 'flex-1 min-w-[45%] py-2 rounded-xl bg-[var(--background,#0d1117)] border border-[var(--border,#263042)] text-slate-300 font-bold text-xs cursor-pointer'
@@ -9200,11 +9200,11 @@
       const diffStr = diff >= 0 ? `+${fmt(diff)}` : `-${fmt(Math.abs(diff))}`;
       showModal(
         '🤝 Confirm Early Sale',
-        'Sell Before Cutting?',
+        '確定要在切開前賣出嗎？',
         `<div class="space-y-2 text-xs font-mono bg-[var(--background,#0d1117)] border border-[var(--border,#263042)] rounded-xl p-3">
-          <div class="flex justify-between"><span class="text-slate-400">Original Cost</span><span class="font-bold text-slate-100">${fmt(cost)}</span></div>
+          <div class="flex justify-between"><span class="text-slate-400">原始成本</span><span class="font-bold text-slate-100">${fmt(cost)}</span></div>
           <div class="flex justify-between"><span class="text-slate-400">Top Offer${bidderTxt}</span><span class="font-black text-amber-300">${fmt(gain)}</span></div>
-          <div class="flex justify-between border-t border-white/10 pt-2"><span class="text-slate-400">Net 淨利 / Loss</span><span class="font-black ${diffCls}">${diffStr}</span></div>
+          <div class="flex justify-between border-t border-white/10 pt-2"><span class="text-slate-400">預估盈虧</span><span class="font-black ${diffCls}">${diffStr}</span></div>
         </div>`,
         [
           {
@@ -9212,7 +9212,7 @@
             cls: 'flex-1 py-2.5 rounded-xl bg-[var(--background,#0d1117)] border border-[var(--border,#263042)] text-slate-200 font-bold text-xs cursor-pointer'
           },
           {
-            label: `✅ Confirm Sell (${fmt(gain)})`,
+            label: `✅ 確認賣出 (${fmt(gain)})`,
             cls: 'flex-1 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-xs cursor-pointer',
             onClick: () => {
               if (!bench.stone || bench.stone.id !== st.id || bench.stone.cut || bench.phase === 'sawing') return;
@@ -9557,7 +9557,7 @@
         const md = MINERAL_MAP[st.mineralId];
         const g = md ? md.grade : 'R';
         st.xrayResult = (g === 'LR' || g === 'UR' || g === 'SSR')
-          ? '💎 X-Ray: Strong Gem Core Detected!'
+          ? '💎 X 光透視：偵測到強烈寶石核心！'
           : (g === 'SR' ? '✨ X 光透視：偵測到中等礦脈反應' : '🪨 X 光透視：密度偏低，礦脈訊號微弱');
         saveGame();
         updateBenchUI();
@@ -9590,14 +9590,14 @@
     const MUSEUM_UPGRADE_COSTS = { 2: 2500000, 3: 6000000, 4: 12000000, 5: 25000000 }; // in cents ($25k, $60k, $120k, $250k)
     const MUSEUM_TICKET_INCOME = { R: 30000, SR: 80000, SSR: 200000, UR: 500000, LR: 1200000 };
     const DAILY_QUEST_POOL = [
-      { id: 'cut_3',    ev: 'cut',      target: 3, emoji: '⚙️', name: 'Slice 3 Geodes',        reward: 26000 },
+      { id: 'cut_3',    ev: 'cut',      target: 3, emoji: '⚙️', name: '切開 3 顆原石',        reward: 26000 },
       { id: 'cut_5',    ev: 'cut',      target: 5, emoji: '🔪', name: 'Slice 5 Geodes',        reward: 48000 },
       { id: 'wash_3',   ev: 'wash',     target: 3, emoji: '💧', name: 'Power Wash 3 Geodes',   reward: 20000 },
       { id: 'craft_2',  ev: 'craft',    target: 2, emoji: '🏺', name: 'Carve 2 Crafts',        reward: 38000 },
-      { id: 'craft_sr', ev: 'craft_sr', target: 1, emoji: '✨', name: 'Carve 1 SR+ Craft',     reward: 42000 },
+      { id: 'craft_sr', ev: 'craft_sr', target: 1, emoji: '✨', name: '雕出 1 件 SR+ 精品',     reward: 42000 },
       { id: 'cut2_win', ev: 'cut2_win', target: 1, emoji: '🔥', name: 'Win 1 Second Cut',      reward: 56000 },
-      { id: 'vip_1',    ev: 'vip',      target: 1, emoji: '👑', name: 'Deliver 1 Bounty',      reward: 60000 },
-      { id: 'sell_2',   ev: 'sell',     target: 2, emoji: '💰', name: 'Complete 2 Sales',      reward: 30000 },
+      { id: 'vip_1',    ev: 'vip',      target: 1, emoji: '👑', name: '完成 1 次懸賞',      reward: 60000 },
+      { id: 'sell_2',   ev: 'sell',     target: 2, emoji: '💰', name: '完成 2 筆交易',      reward: 30000 },
       { id: 'xray_1',   ev: 'xray',     target: 1, emoji: '📺', name: '使用 1 次 X 光透視',      reward: 20000 }
     ];
     const DAILY_CHEST_BASE = 80000; // base $800 -> Day 1: $400, Day 5: $1,760
@@ -9781,28 +9781,28 @@
 
     const RANK_LADDERS = [
       {
-        id: 'champion', name: 'Geode Champion', emoji: '🏆', unit: 'wins',
-        desc: 'Finish #1 in 5-Day Showdowns.',
+        id: 'champion', name: '開石王者', emoji: '🏆', unit: 'wins',
+        desc: '在 5 天爭霸賽中奪得冠軍。',
         targets: [1, 5, 15, 30, 50],
         fmtVal: v => `${v}`,
         getVal: () => (game && game.stats && game.stats.wins) || 0
       },
       {
-        id: 'fold', name: 'Fold Master', emoji: '🤝', unit: 'folds',
+        id: 'fold', name: '閃避高手', emoji: '🤝', unit: 'folds',
         desc: 'Trigger GODLIKE FOLD! on early sales.',
         targets: [1, 10, 30, 60, 100],
         fmtVal: v => `${v}`,
         getVal: () => (game && game.stats && game.stats.godFolds) || 0
       },
       {
-        id: 'wealth', name: 'Wealth Legend', emoji: '💰', unit: '',
+        id: 'wealth', name: '傳奇富豪', emoji: '💰', unit: '',
         desc: 'Cumulative lifetime earnings.',
         targets: [100000000, 500000000, 1500000000, 3000000000, 5000000000],
         fmtVal: v => v >= 100000000 ? `$${Math.round(v / 100000000)}M` : fmt(v),
         getVal: () => getLifetimeEarned()
       },
       {
-        id: 'research', name: 'Research Doctor', emoji: '🎓', unit: 'PT',
+        id: 'research', name: '礦石博士', emoji: '🎓', unit: 'PT',
         desc: 'Earn Codex Research Points (max 600).',
         targets: [50, 120, 220, 350, 500],
         fmtVal: v => `${v}`,
@@ -9940,12 +9940,12 @@
         const got = it.tierIdx >= 5;
         return `<div class="flex items-center justify-between text-xs font-mono py-1.5 px-2.5 rounded-lg bg-black/35 border ${got ? 'border-sky-400/50' : 'border-white/10'}">
           <span>${it.lad.emoji} ${it.lad.name}</span>
-          <span class="font-black ${got ? 'text-sky-300' : 'text-slate-500'}">${got ? '💎 DIAMOND' : (it.curTier ? it.curTier.label : 'UNRANKED')}</span>
+          <span class="font-black ${got ? 'text-sky-300' : 'text-slate-500'}">${got ? '💎 DIAMOND' : (it.curTier ? it.curTier.label : '未入階')}</span>
         </div>`;
       }).join('');
       showModal(
-        '👑 SUPREME RANK',
-        'MASTER CREST',
+        '👑 至尊榮耀',
+        '大師獎牌',
         `<div class="flex flex-col items-center gap-2">
           <img src="${src}" class="w-36 h-36 sm:w-40 sm:h-40 rounded-2xl object-cover border-2 bg-[#0c0e12]" style="border-color:${rs.isMaster ? MASTER_TIER.color : 'rgba(148,163,184,0.35)'};${rs.isMaster ? 'box-shadow:0 0 32px rgba(192,132,252,0.6)' : 'filter:grayscale(1) contrast(1.15) brightness(0.42)'}" />
           <div class="text-xs font-mono font-black ${rs.isMaster ? 'text-fuchsia-300' : 'text-slate-400'}">${rs.isMaster ? '✓ 大師徽章已解鎖！' : `🔒 集齊 4 顆鑽石 (${rs.diamonds}/4)`}</div>
@@ -9999,7 +9999,7 @@
         { name: 'Gold Rush Day',     desc: 'All geodes on Daily Market roll +15% value.',  badge: '💰 +15% Value' },
         { name: 'Curator Special',   desc: 'Extra spotlight 高價精品 boulders appear.', badge: '👑 Extra Spotlights' },
         { name: 'Flea Blowout',      desc: 'Daily Market stock starts discounted 15%.',    badge: '🏷️ -15% Price' },
-        { name: 'Lucky Vein Day',    desc: 'Great day to chase rare SSR/UR geodes!',       badge: '✨ High Luck' }
+        { name: '福脈吉日',    desc: '今天適合衝刺稀有 SSR/UR 原石！',       badge: '✨ 幸運加成' }
       ];
       const mod = mods[num % mods.length];
       return { key, num, mod };
@@ -10146,7 +10146,7 @@
           const src = getRankCrestSrc(showTier);
           const borderCls = t ? t.border : 'border-white/15';
           const bgCls = t ? t.bg : 'from-[#11161f] to-[#0c0f15]';
-          const labelTxt = t ? t.label : 'UNRANKED';
+          const labelTxt = t ? t.label : '未入階';
           const barCol = t ? t.color : '#64748b';
           return `<button type="button" data-open-ladder="${it.lad.id}" class="p-2.5 rounded-2xl bg-gradient-to-br ${bgCls} border ${borderCls} flex flex-col items-center gap-1.5 text-center cursor-pointer active:scale-[0.98] transition shadow-lg">
             <div class="relative w-16 h-16 rounded-xl overflow-hidden bg-[#0c0e12] border border-white/15 flex items-center justify-center">
@@ -10169,8 +10169,8 @@
                 <span class="text-sm font-black tracking-wide ${rs.isMaster ? 'text-fuchsia-200' : 'text-slate-100'}">👑 MASTER</span>
                 <span class="font-mono text-[10px] font-black px-2 py-0.5 rounded-full ${rs.isMaster ? 'bg-fuchsia-500/30 text-fuchsia-200 border border-fuchsia-300/60' : 'bg-black/40 text-sky-300 border border-white/15'}">${rs.diamonds} / 4 💎</span>
               </div>
-              <div class="flex items-center gap-1.5">${diaPips}<span class="text-[9px] text-slate-400 ml-1">${rs.isMaster ? 'Supreme Rank Achieved!' : '4 Diamonds → Master'}</span></div>
-              <div class="text-[9px] text-amber-300/90 font-bold">Tap any crest to view full medal artwork →</div>
+              <div class="flex items-center gap-1.5">${diaPips}<span class="text-[9px] text-slate-400 ml-1">${rs.isMaster ? 'Supreme Rank Achieved!' : '4 顆鑽石 → 大師'}</span></div>
+              <div class="text-[9px] text-amber-300/90 font-bold">點擊任一獎牌查看完整大圖與鑄造礦石 →</div>
             </div>
           </button>
           <div class="grid grid-cols-2 gap-2.5">${cardsHtml}</div>
@@ -10206,7 +10206,7 @@
             ${q.claimed
               ? `<span class="shrink-0 font-mono text-[10px] font-black text-emerald-400 px-1.5">Done</span>`
               : (ready
-                ? `<button data-claim-q="${idx}" class="shrink-0 px-2.5 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-black font-black text-[10px] cursor-pointer shadow animate-pulse">Claim ${fmt(q.reward)}</button>`
+                ? `<button data-claim-q="${idx}" class="shrink-0 px-2.5 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-black font-black text-[10px] cursor-pointer shadow animate-pulse">領取 ${fmt(q.reward)}</button>`
                 : `<span class="shrink-0 font-mono text-[10px] font-black text-amber-300 px-1">+${fmt(q.reward)}</span>`)}
           </div>`;
         }).join('');
@@ -10215,7 +10215,7 @@
           <div class="flex items-center justify-between gap-2">
             <div>
               <div class="text-xs font-black text-amber-300">📋 每日任務 (${doneCnt}/3) <span class="text-[10px] font-mono text-emerald-300">· Day ${game.day || 1}</span></div>
-              <div class="text-[10px] text-slate-400">Small bonus grows each day · Finish all 3 for a chest!</div>
+              <div class="text-[10px] text-slate-400">每日獎勵隨天數提高 · 完成全部 3 項領取寶箱！</div>
             </div>
             ${game.dailyChestClaimed
               ? `<span class="px-2 py-1 rounded-lg bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 font-black text-[10px]">🎁 Claimed</span>`
@@ -10258,8 +10258,8 @@
           <div class="flex justify-between text-xs"><span class="font-black text-amber-300">🏅 Master Emblems ${unlocked}/${ACHIEVEMENTS.length}</span><span class="font-mono font-black">${pct}%</span></div>
           <div class="h-2 rounded-full bg-black/40 overflow-hidden"><div class="h-full rounded-full" style="width:${pct}%;background:linear-gradient(90deg,#fbbf24,#34d399)"></div></div>
           <div class="flex items-center justify-between text-[9px] font-mono text-slate-400">
-            <span>Best Piece: <strong class="text-amber-200">${fmt(game.bestVal || 0)}</strong></span>
-            <span>Best Day: <strong class="text-emerald-300">${fmt(Math.max(0, getBestSingleDayNet()))}</strong></span>
+            <span>最高 Piece: <strong class="text-amber-200">${fmt(game.bestVal || 0)}</strong></span>
+            <span>最高 Day: <strong class="text-emerald-300">${fmt(Math.max(0, getBestSingleDayNet()))}</strong></span>
             <span>Lifetime: <strong class="text-sky-300">${fmt(Math.max(0, getLifetimeEarned()))}</strong></span>
           </div>
         </div>`;
@@ -10291,7 +10291,7 @@
         return `<button data-skin="${sk.id}" ${unlocked ? '' : 'disabled'} class="p-2.5 rounded-xl border text-left flex flex-col gap-1.5 ${equipped ? 'border-amber-400 bg-amber-500/15' : (unlocked ? 'border-[var(--border,#263042)] bg-[#151b24] cursor-pointer hover:border-amber-400/60' : 'border-[var(--border,#263042)]/60 bg-[#0d1117] opacity-60 cursor-not-allowed')}">
           <div class="h-5 w-full rounded-md border border-white/15" style="background:${sk.swatch}"></div>
           <div class="text-[11px] font-black truncate">${sk.name}</div>
-          <div class="text-[9px] font-mono ${equipped ? 'text-amber-300' : 'text-slate-400'}">${equipped ? '✓ Equipped' : (unlocked ? 'Tap to Equip' : '🔒 ' + sk.cond)}</div>
+          <div class="text-[9px] font-mono ${equipped ? 'text-amber-300' : 'text-slate-400'}">${equipped ? '✓ 裝備中' : (unlocked ? '點擊裝備' : '🔒 ' + sk.cond)}</div>
         </button>`;
       }).join('');
       sg.querySelectorAll('[data-skin]').forEach(btn => {
@@ -10315,19 +10315,19 @@
       _dsBtn.addEventListener('click', () => {
         sfx.init(); sfx.click();
         const info = getDailySeedInfo();
-        const best = (game.dailyBest && game.dailyBest[info.key]) || 0;
+        const best = (game.daily最高 && game.dailyBest[info.key]) || 0;
         showModal(
           `📅 每日種子 · ${info.key}`,
           info.mod.name,
           `<div class="space-y-2 text-xs text-slate-300">
             <div class="p-2.5 rounded-xl bg-sky-500/10 border border-sky-400/40 text-sky-200 font-bold text-center">${info.mod.badge}</div>
             <p class="leading-relaxed text-center">${info.mod.desc}</p>
-            <div class="p-2 rounded-xl bg-black/30 flex justify-between font-mono"><span>Today's Best Cut</span><strong class="text-amber-300">${fmt(best)}</strong></div>
+            <div class="p-2 rounded-xl bg-black/30 flex justify-between font-mono"><span>今日最佳一刀</span><strong class="text-amber-300">${fmt(best)}</strong></div>
           </div>`,
           [
             { label: '關閉', cls: 'flex-1 py-2 rounded-xl bg-[#0d1117] border border-[var(--border,#263042)] text-slate-300 font-bold text-xs cursor-pointer' },
             {
-              label: '🎲 Load Daily Market',
+              label: '🎲 載入每日種子市集',
               cls: 'flex-1 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-black font-black text-xs cursor-pointer',
               onClick: () => {
                 const mkt = MARKETS.find(m => m.id === currentMarketId) || MARKETS[0];
