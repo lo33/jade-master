@@ -786,7 +786,7 @@
         工作台<span id="navBenchDot" class="hidden ml-1 inline-block w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
       </button>
       <button data-view="gallery" class="nav-btn px-2.5 py-1 rounded-md text-[var(--muted-foreground,#94a3b8)] cursor-pointer">
-        Codex <span id="navGalCnt" class="font-mono opacity-75">0</span>
+        圖鑑 <span id="navGalCnt" class="font-mono opacity-75">0</span>
       </button>
       <button data-view="tools" class="nav-btn px-2.5 py-1 rounded-md text-[var(--muted-foreground,#94a3b8)] cursor-pointer">工具</button>
     </nav>
@@ -794,8 +794,8 @@
     <!-- Wallet + Quick Actions -->
     <div class="hdr-wallet-row flex items-center gap-1.5 sm:gap-2">
       <div id="hdrCash" class="font-mono text-sm sm:text-base font-black text-emerald-400 tabular-nums">$1,000</div>
-      <button id="btnEndDay" class="px-2 py-1 rounded-md text-[11px] sm:text-xs font-black bg-amber-500/15 text-amber-300 border border-amber-500/40 hover:bg-amber-500/25 cursor-pointer whitespace-nowrap" title="Bank Advance / Loans">🌙 End Day</button>
-      <button id="btnResetAll" class="px-2 py-1 rounded-md text-[11px] font-bold bg-[var(--background,#0d1117)] hover:border-rose-400/60 text-slate-300 hover:text-rose-300 border border-[var(--border,#263042)] cursor-pointer whitespace-nowrap" title="Restart game">🔄 Restart</button>
+      <button id="btnEndDay" class="px-2 py-1 rounded-md text-[11px] sm:text-xs font-black bg-amber-500/15 text-amber-300 border border-amber-500/40 hover:bg-amber-500/25 cursor-pointer whitespace-nowrap" title="Bank Advance / Loans">🌙 結束今天</button>
+      <button id="btnResetAll" class="px-2 py-1 rounded-md text-[11px] font-bold bg-[var(--background,#0d1117)] hover:border-rose-400/60 text-slate-300 hover:text-rose-300 border border-[var(--border,#263042)] cursor-pointer whitespace-nowrap" title="Restart game">🔄 重開</button>
       <button id="btnSound" class="px-2 py-1 rounded-md text-xs bg-slate-800/85 hover:bg-slate-700 text-slate-100 border border-white/25 cursor-pointer" title="Toggle sound & music">🔊</button>
     </div>
   </header>
@@ -871,9 +871,9 @@
           <div id="benchFxBanner" class="hidden pointer-events-none absolute top-1/2 left-1/2 z-20 w-[88%] max-w-sm text-center"></div>
 
           <div id="benchEmpty" class="absolute inset-0 flex flex-col items-center justify-center gap-3 p-6 text-center">
-            <div class="text-slate-400 text-sm">Pick a geode from the market first</div>
+            <div class="text-slate-400 text-sm">請先從市集挑選一顆原石</div>
             <button id="btnGoMarket" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer">
-              Go to Market →
+              前往市集 →
             </button>
           </div>
         </div>
@@ -925,7 +925,7 @@
           <!-- Pre-Purchase Preview Card (shown BEFORE buying; crowd is watching and bids AFTER purchase) -->
           <div id="previewInfoBox" class="hidden p-3.5 rounded-xl bg-[var(--background,#0d1117)] border border-slate-700/80 text-center space-y-1.5">
             <div class="text-sm font-black text-amber-300">👀 現場圍觀中</div>
-            <p class="text-[11px] text-slate-400 leading-relaxed">Rivals and appraisers are watching. Buy the geode to start live bidding.</p>
+            <p class="text-[11px] text-slate-400 leading-relaxed">對手與鑑定師都在圍觀！買下原石即可開始即時喊價。</p>
           </div>
 
           <!-- Pure Experts & Crowd Live Bidding Window (Offer & Early Sell pinned ABOVE chat for instant mobile access!) -->
@@ -2077,10 +2077,10 @@
     }
 
     const TOOLS = [
-      { id: 'energy', name: '⚡ Turbo Diamond Wheel', desc: 'Faster wet-saw cuts & higher stone value',  max: 2, costs: [200000, 750000],                   labels: ['Fast · +12%', 'Turbo · +25%'] },
-      { id: 'saw',    name: '⚙️ Precision Saw Blade',   desc: 'Mirror cuts boost value & 2nd-cut success rate', max: 4, costs: [180000, 550000, 1400000, 3000000], labels: ['+15% · Better 2nd Cut', '+35% · High 2nd Cut', '+60% · Pro 2nd Cut', '+95% · Master 2nd Cut'] },
-      { id: 'haggle', name: '🤝 Desert Haggling', desc: 'Permanent market buy discount (full cut value kept)', max: 3, costs: [220000, 700000, 1800000],           labels: ['-12%', '-24%', '-35%'] },
-      { id: 'scale',  name: '⚖️ Precision Scale Kit',   desc: 'Unlocks density, quality grade & +5%/+10% bids',  max: 2, costs: [150000, 500000],                   labels: ['Quality +5% Bids', 'Exact Density +10% Bids'] }
+      { id: 'energy', name: '⚡ 渦輪鑽石鋸輪', desc: '加快濕切速度並提升原石價值',  max: 2, costs: [200000, 750000],                   labels: ['快速 · +12%', '渦輪 · +25%'] },
+      { id: 'saw',    name: '⚙️ 精密拋光鋸片',   desc: '鏡面切工提升價值與第二刀成功率', max: 4, costs: [180000, 550000, 1400000, 3000000], labels: ['+15% · 提高第二刀', '+35% · 高成功率', '+60% · 專業切工', '+95% · 大師切工'] },
+      { id: 'haggle', name: '🤝 早市殺價術', desc: '永久降低原石買價（切出價值不打折）', max: 3, costs: [220000, 700000, 1800000],           labels: ['-12%', '-24%', '-35%'] },
+      { id: 'scale',  name: '⚖️ 精密電子秤組',   desc: '解鎖精準密度、等級提示與 +5%/+10% 出價',  max: 2, costs: [150000, 500000],                   labels: ['品質提示 +5% 出價', '精準密度 +10% 出價'] }
     ];
 
     const CROWD_CAST = [
@@ -2098,25 +2098,25 @@
       { name: '大亨王董',          emoji: '🤑', expert: false }
     ];
     const CROWD_HYPE_LINES = [
-      '"Whoa! Fine crystal grain—do NOT sell, slice it!"',
-      '"That washed crust is glowing! Cut it right now!"',
-      '"See that mineral vein? One slice could change everything!"',
-      '"Slice it! How could you sleep without seeing inside?"',
-      '"I know a winner—sell it to me right now!"',
-      '"Sharp eye—this skin screams high clarity!"'
+      '"哇！這皮殼顆粒超細，千萬別賣，切開！"',
+      '"沖乾淨之後這水頭在發光！立刻下刀！"',
+      '"看到這條礦脈色帶了嗎？一刀可能翻身！"',
+      '"快切吧！不看裡面今晚睡得著嗎？"',
+      '"這顆八成是好料，賣給我吧！"',
+      '"眼光真準，這皮殼一看就有種水！"'
     ];
     const CROWD_SCARE_LINES = [
-      '"Oof… dry chalky back side. Take the cash while you can!"',
-      '"Dull matte skin after washing—looks barren inside."',
-      '"Deep surface fractures… could be a bust. Sell it!"',
-      '"Trust me, something feels off. Dump it now!"',
-      '"Still thinking? Take the offer before it hits $0!"',
-      '"I busted on this exact crust earlier—take the cash!"'
+      '"唉呀…背面乾巴巴像粉筆，趁現在拿錢吧！"',
+      '"洗完還是乾澀無光，裡面恐怕是空的。"',
+      '"皮面裂紋很深…可能要垮了，快賣吧！"',
+      '"信我一次，這顆手感不對，趕快出手！"',
+      '"還在猶豫？別等切開變 $0 才後悔！"',
+      '"我上次切同款皮殼直接垮掉，拿錢最穩！"'
     ];
     const CROWD_RAISE_LINES = [
-      '"Okay, okay! I\'ll bump my offer—deal?"',
-      '"That luster is too clean… raising my bid!"',
-      '"Highest bid on the floor! Take the guaranteed cash!"'
+      '"好啦好啦！我再加點價，成交嗎？"',
+      '"這光澤太誘人了…我提高出價！"',
+      '"全場最高價了！穩賺不賠快賣吧！"'
     ];
     const CROWD_DROP_LINES = [
       '"猶豫太久了，我先降點價。"',
@@ -5723,7 +5723,7 @@
       const delta = newBid - curOffer;
       const deltaTag = delta > 0 ? `📈 Up +${fmt(delta)}` : (delta < 0 ? `📉 Drop -${fmt(-delta)}` : 'Hold');
       const suffix = rivalObj
-        ? ` (${deltaTag} → Bid ${fmt(newBid)} · Worth ${fmt(rivalObj.wealth)})`
+        ? ` (${deltaTag} → Bid ${fmt(newBid)} · 價值 ${fmt(rivalObj.wealth)})`
         : ` (${deltaTag} → Bid ${fmt(newBid)})`;
       st.crowdLogs.push({ who, text: line + suffix, cls });
       if (st.crowdLogs.length > 16) st.crowdLogs = st.crowdLogs.slice(-16);
@@ -6130,7 +6130,7 @@
       // Always keep the pinned Stone Name & Original Purchase Cost row updated (both before & after cutting!)
       const nextH = Math.min(CLOSE_HOUR, getCurrentHour() + 1);
       const dimTxt = st.dims ? `${st.dims.l}×${st.dims.w}×${st.dims.h}cm` : '';
-      const weightPart = game.tools.scale >= 2 ? `${st.weightKg}kg (${dimTxt}) · Density ${st.density}` : `${st.weightKg}kg (${dimTxt})`;
+      const weightPart = game.tools.scale >= 2 ? `${st.weightKg}kg (${dimTxt}) · 密度 ${st.density}` : `${st.weightKg}kg (${dimTxt})`;
       document.getElementById('pcTitle').textContent = `${crust.name} Geode`;
       document.getElementById('pcMeta').innerHTML = st.hourConsumed
         ? `${weightPart} · <span class="whitespace-nowrap">Clock ${formatClock(getCurrentHour())}</span>`
@@ -6234,7 +6234,7 @@
               hintEl.textContent = '🔨 點擊原石開窗窺探內部！  🖱️ Drag / 👆 Swipe 360°';
             }
           } else {
-            document.getElementById('benchStonePill').textContent = `${crust.name} · Cost ${fmt(st.price)}`;
+            document.getElementById('benchStonePill').textContent = `${crust.name} · 成本 ${fmt(st.price)}`;
             primaryBtn.disabled = false;
             primaryBtn.textContent = '💧 高壓沖洗！';
             hintEl.textContent = '🖱️ Drag / 👆 Swipe to rotate | Click 高壓沖洗！';
@@ -6298,7 +6298,7 @@
 
         document.getElementById('benchStonePill').textContent = st.craftObj
           ? `③ 雕刻ed · ${st.craftObj.emoji} ${st.craftObj.name}`
-          : `${minDef.name} · Cost ${fmt(st.price)}`;
+          : `${minDef.name} · 成本 ${fmt(st.price)}`;
 
         const dispGrade = st.craftObj ? st.craftObj.grade : minDef.grade;
         const ovLabel = dispGrade === 'LR' ? '✦ LR ✦' : (dispGrade === 'UR' ? '★ UR ★' : dispGrade);
@@ -6434,7 +6434,7 @@
           const totalUsable = (st.yieldChunks || []).filter(ch => ch.size !== 'scrap').length;
           cBtn.textContent = (st.craftedList || []).length > 0
             ? `🏺 Carve Remaining ${uncarvedCnt} Blocks (${st.craftedList.length}/${totalUsable} Done)`
-            : `🏺 雕刻成精品 (${totalUsable} ${totalUsable === 1 ? 'Usable Block' : 'Usable Blocks'}!)`;
+            : `🏺 雕刻成精品 (${totalUsable} 塊可用玉料)`;
         } else {
           cBtn.classList.add('hidden');
         }
@@ -7595,7 +7595,7 @@
       if (pnlEl) {
         const startC = typeof game.dayStartCash === 'number' ? game.dayStartCash : STARTING_CASH;
         const pnl = Math.round((game.cash - (game.debt || 0)) - startC);
-        pnlEl.textContent = pnl >= 0 ? `Today +${fmt(pnl)}` : `Today -${fmt(Math.abs(pnl))}`;
+        pnlEl.textContent = pnl >= 0 ? `今日 +${fmt(pnl)}` : `Today -${fmt(Math.abs(pnl))}`;
         pnlEl.className = pnl > 0
           ? 'px-1.5 py-0.5 rounded text-[10px] font-black bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 whitespace-nowrap'
           : (pnl < 0
@@ -8051,7 +8051,7 @@
               <div class="font-bold text-xs truncate">${unlocked ? m.name : '???'}</div>
               ${unlocked ? (() => { const gi = getGeodeResearchInfo(m.id); return `<span class="shrink-0 px-1 rounded text-[9px] font-mono font-black ${gi.complete ? 'bg-amber-400 text-black' : 'bg-sky-500/20 text-sky-300 border border-sky-400/35'}">${gi.complete ? '★10' : 'Lv.' + gi.level}</span>`; })() : ''}
             </div>
-            <div class="text-[10px] font-mono text-[var(--muted-foreground,#94a3b8)]">${unlocked ? (m.baseVal === 0 ? 'Worthless $0' : `Est. ${GRADE_VAL_RANGES[m.grade][0]}x–${GRADE_VAL_RANGES[m.grade][1]}x`) : `Density ${m.density}`}</div>
+            <div class="text-[10px] font-mono text-[var(--muted-foreground,#94a3b8)]">${unlocked ? (m.baseVal === 0 ? '廢料 $0' : `估價 ${GRADE_VAL_RANGES[m.grade][0]}x–${GRADE_VAL_RANGES[m.grade][1]}x`) : `密度 ${m.density}`}</div>
           </div>
         `;
         {
@@ -8134,7 +8134,7 @@
                 ? 'bg-emerald-600 hover:bg-emerald-500 text-white cursor-pointer'
                 : 'bg-[var(--background,#0d1117)] text-[var(--muted-foreground,#94a3b8)] border border-[var(--border,#263042)] opacity-55'
           }">
-            ${isMax ? '✓ MAXED' : `Upgrade · ${fmt(cost)}`}
+            ${isMax ? '✓ MAXED' : `升級 · ${fmt(cost)}`}
           </button>
         `;
         if (canBuy) {
@@ -8195,7 +8195,7 @@
       if (!isRankedRaceStarted()) {
         btn.className = 'rank-tutorial';
         mainEl.innerHTML = `<span class="hr-icon">🏁</span> 開賽前`;
-        gapEl.textContent = 'LOCKED';
+        gapEl.textContent = '未開賽';
         subEl.textContent = '先完成新手原石 ▾';
         btn.title = 'Finish your Free Starter Geode to start the Ranked Race & unlock rival loans!';
         return;
@@ -8494,8 +8494,8 @@
                   ? _pickUnique(CROWD_HYPE_LINES)
                   : _pickUnique(CROWD_SCARE_LINES)))));
         const quoteSuffix = rivalObj
-          ? ` (Bid ${fmt(bid)} · Worth ${fmt(rivalObj.wealth)})`
-          : ` (Bid ${fmt(bid)})`;
+          ? ` (出價 ${fmt(bid)} · 價值 ${fmt(rivalObj.wealth)})`
+          : ` (出價 ${fmt(bid)})`;
         const cls = rivalObj ? 'text-fuchsia-300' : (isExpert ? 'text-amber-300' : (hyped ? 'text-emerald-300' : 'text-sky-300'));
         st.crowdLogs.push({ who, text: baseLine + quoteSuffix, cls });
 
@@ -8525,13 +8525,13 @@
       const net = Math.round(actualVal - soldPrice);
       rival.wealth = Math.max(0, before + net);
       if (net > 0) {
-        rival.lastEvent = `Bought your geode (${stoneLabel}), profited +${fmt(net)}! Worth ${fmt(rival.wealth)}.`;
-        game.rivalFeed = `🔥 ${rival.emoji} ${rival.name} made +${fmt(net)} on your geode! (${fmt(rival.wealth)})`;
+        rival.lastEvent = `買下你的原石（${stoneLabel}），賺了 +${fmt(net)}！總資產 ${fmt(rival.wealth)}。`;
+        game.rivalFeed = `🔥 ${rival.emoji} ${rival.name} 從你的原石賺走 +${fmt(net)}！（${fmt(rival.wealth)}）`;
       } else if (net < 0) {
-        rival.lastEvent = `Paid ${fmt(soldPrice)} for your geode and BUSTED -${fmt(-net)}! Worth ${fmt(rival.wealth)}.`;
-        game.rivalFeed = `😂 ${rival.emoji} ${rival.name} busted -${fmt(-net)} on your geode! (${fmt(rival.wealth)})`;
+        rival.lastEvent = `花 ${fmt(soldPrice)} 買下你的原石結果切垮 -${fmt(-net)}！總資產 ${fmt(rival.wealth)}。`;
+        game.rivalFeed = `😂 ${rival.emoji} ${rival.name} 買你的原石切垮了 -${fmt(-net)}！（${fmt(rival.wealth)}）`;
       } else {
-        rival.lastEvent = `Paid ${fmt(soldPrice)} for your geode and broke even (${fmt(rival.wealth)}).`;
+        rival.lastEvent = `花 ${fmt(soldPrice)} 買下你的原石剛好打平（${fmt(rival.wealth)}）。`;
       }
       saveGame();
       updateHeader();
@@ -8552,11 +8552,11 @@
       const rivalDelta = rivalBuyer ? applyRivalStoneTrade(rivalBuyer, soldPrice, actualVal, `${minDef.grade} ${minDef.name}`) : null;
 
       showModal(
-        rivalBuyer ? '🤝 Sold to Rival!' : '🤝 Sold to Crowd Buyer!',
-        `Received +${fmt(soldPrice)} (${st.isFreeTrial ? '0 hr · Free Trial' : '1 hr'})`,
+        rivalBuyer ? '🤝 已賣給對手！' : '🤝 已賣給買家！',
+        `實收 +${fmt(soldPrice)}（${st.isFreeTrial ? '0 小時 · 新手體驗' : '1 小時'}）`,
         `<div class="p-3 rounded-xl bg-[var(--background,#0d1117)] border border-amber-500/40 space-y-1.5 text-xs font-mono">
-           <div class="flex justify-between"><span>Your Cost</span><strong class="text-slate-300">${fmt(st.price)}</strong></div>
-           <div class="flex justify-between"><span>Sold to ${buyerLabel}</span><strong class="text-emerald-400">+${fmt(soldPrice)}</strong></div>
+           <div class="flex justify-between"><span>你的成本</span><strong class="text-slate-300">${fmt(st.price)}</strong></div>
+           <div class="flex justify-between"><span>售予 ${buyerLabel}</span><strong class="text-emerald-400">+${fmt(soldPrice)}</strong></div>
          </div>
          <p class="text-xs text-slate-200 leading-relaxed">${buyerLabel} grins: "Slicing it open right now—wanna see what was inside?"</p>`,
         [
@@ -8626,7 +8626,7 @@
             }
           },
           {
-            label: 'Skip & Next Geode →',
+            label: '略過並繼續 →',
             cls: 'w-full py-2.5 rounded-xl bg-[var(--background,#0d1117)] border border-[var(--border,#263042)] font-bold text-xs cursor-pointer',
             onClick: onDone
           }
@@ -8645,12 +8645,12 @@
       const rivalDelta = rivalBuyer ? applyRivalStoneTrade(rivalBuyer, soldPrice, buyerVal, `${minDef.grade} ${minDef.name}`) : null;
 
       showModal(
-        '💰 Sold!',
-        `+${fmt(soldPrice)} (${st.isFreeTrial ? '0 hr · Free Trial' : '1 hr'})`,
-        `<p class="text-xs text-slate-200 leading-relaxed">${buyerLabel} bought your [${minDef.grade} ${minDef.name}] and is going for a 2nd cut—watch?</p>`,
+        '💰 已售出！',
+        `+${fmt(soldPrice)}（${st.isFreeTrial ? '0 小時 · 新手體驗' : '1 小時'}）`,
+        `<p class="text-xs text-slate-200 leading-relaxed">${buyerLabel} 買走了你的 [${minDef.grade} ${minDef.name}]，正準備挑戰第二刀——要圍觀嗎？</p>`,
         [
           {
-            label: '👀 Watch Buyer 2nd Cut!',
+            label: '👀 圍觀買家切第二刀！',
             cls: 'w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-sm cursor-pointer shadow',
             onClick: () => {
               if (!buyerWon) sfx.gradeChime('SSR', 1000);
@@ -8674,7 +8674,7 @@
             }
           },
           {
-            label: 'Skip & Next Geode →',
+            label: '略過並繼續 →',
             cls: 'w-full py-2.5 rounded-xl bg-[var(--background,#0d1117)] border border-[var(--border,#263042)] font-bold text-xs cursor-pointer',
             onClick: onDone
           }
@@ -9582,10 +9582,10 @@
     // SINGLE-PLAYER RETENTION: MUSEUM WING, ACHIEVEMENTS, VIP ORDERS, SKINS & DAILY SEED
     // =========================================================================
     const SAW_SKINS = [
-      { id: 'steel',    name: 'Classic Steel',  swatch: 'linear-gradient(135deg,#475569,#f8fafc)', cond: 'Default',           check: () => true },
-      { id: 'titanium', name: 'Titanium Blue',  swatch: 'linear-gradient(135deg,#1e3a8a,#38bdf8)', cond: '5 Geodes Cut',      check: () => Object.keys(game.discovered || {}).length >= 5 },
-      { id: 'gold',     name: '24K Royal Gold', swatch: 'linear-gradient(135deg,#78350f,#fbbf24)', cond: '5 Crafts Unlocked', check: () => Object.keys(game.craftDiscovered || {}).length >= 5 },
-      { id: 'obsidian', name: 'Obsidian Neon',  swatch: 'linear-gradient(135deg,#09090b,#e879f9)', cond: 'Any GOLD Rank',     check: () => typeof getRankedSummary === 'function' && getRankedSummary().items.some(x => x.tierIdx >= 3) }
+      { id: 'steel',    name: '經典精鋼',  swatch: 'linear-gradient(135deg,#475569,#f8fafc)', cond: '預設解鎖',           check: () => true },
+      { id: 'titanium', name: '鈦藍合金',  swatch: 'linear-gradient(135deg,#1e3a8a,#38bdf8)', cond: '解鎖 5 種原石',      check: () => Object.keys(game.discovered || {}).length >= 5 },
+      { id: 'gold',     name: '24K 皇家金', swatch: 'linear-gradient(135deg,#78350f,#fbbf24)', cond: '解鎖 5 款雕刻', check: () => Object.keys(game.craftDiscovered || {}).length >= 5 },
+      { id: 'obsidian', name: '黑曜霓虹',  swatch: 'linear-gradient(135deg,#09090b,#e879f9)', cond: '任一天梯達金牌',     check: () => typeof getRankedSummary === 'function' && getRankedSummary().items.some(x => x.tierIdx >= 3) }
     ];
     const MUSEUM_UPGRADE_COSTS = { 2: 2500000, 3: 6000000, 4: 12000000, 5: 25000000 }; // in cents ($25k, $60k, $120k, $250k)
     const MUSEUM_TICKET_INCOME = { R: 30000, SR: 80000, SSR: 200000, UR: 500000, LR: 1200000 };
@@ -9873,7 +9873,7 @@
         if (heroTier) { heroTier.textContent = t.label; heroTier.style.color = unlocked ? t.color : '#94a3b8'; }
         if (heroReq) heroReq.textContent = `${lad.fmtVal(tgt)}${unitTxt} required`;
         if (heroStatus) {
-          heroStatus.textContent = unlocked ? '✓ UNLOCKED' : `🔒 Locked · ${lad.fmtVal(val)} / ${lad.fmtVal(tgt)}${unitTxt}`;
+          heroStatus.textContent = unlocked ? '✓ 已解鎖' : `🔒 未解鎖 · ${lad.fmtVal(val)} / ${lad.fmtVal(tgt)}${unitTxt}`;
           heroStatus.className = `text-[11px] font-mono font-black ${unlocked ? 'text-emerald-400' : 'text-slate-400'}`;
         }
         if (heroMats) {
@@ -9948,7 +9948,7 @@
         'MASTER CREST',
         `<div class="flex flex-col items-center gap-2">
           <img src="${src}" class="w-36 h-36 sm:w-40 sm:h-40 rounded-2xl object-cover border-2 bg-[#0c0e12]" style="border-color:${rs.isMaster ? MASTER_TIER.color : 'rgba(148,163,184,0.35)'};${rs.isMaster ? 'box-shadow:0 0 32px rgba(192,132,252,0.6)' : 'filter:grayscale(1) contrast(1.15) brightness(0.42)'}" />
-          <div class="text-xs font-mono font-black ${rs.isMaster ? 'text-fuchsia-300' : 'text-slate-400'}">${rs.isMaster ? '✓ MASTER UNLOCKED!' : `🔒 Collect all 4 Diamonds (${rs.diamonds}/4)`}</div>
+          <div class="text-xs font-mono font-black ${rs.isMaster ? 'text-fuchsia-300' : 'text-slate-400'}">${rs.isMaster ? '✓ 大師徽章已解鎖！' : `🔒 集齊 4 顆鑽石 (${rs.diamonds}/4)`}</div>
           ${matsHtml}
           <div class="w-full space-y-1">${listHtml}</div>
         </div>`,
